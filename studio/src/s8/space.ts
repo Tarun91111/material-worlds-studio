@@ -1,0 +1,35 @@
+// The orbit drawer in 3D: a molten sun behind the phone, app-marble planets on brass rings that go round both. Sun and sky as in part 5.
+import * as THREE from "three";
+import type { App } from "../kit/assets";
+import type { World } from "../kit/engine";
+import { appMarble, ballGeo, mat, mesh } from "../kit/parts";
+import { BRASS } from "../kit/palette";
+import { rng } from "../kit/noise";
+import { scene } from "../a/common";
+import { eye8, ringAt, SUN, SUN_R, swing, TIP } from "./moves";
+const GRAD = "float h(vec3 p){ p = fract(p * vec3(0.1031,0.1030,0.0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); } float n3(vec3 x){ vec3 i = floor(x), f = fract(x); f = f*f*(3.0-2.0*f); return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z); }";
+/** ring radius, angle at the start, size. The Orb rides the first ring at 0.62 */
+const P: { app: App; r: number; a: number; s: number; w: number; ring?: string }[] = [
+  { app: "maps", r: 7.7, a: 1.75, s: 1.15, w: 1 }, { app: "gmail", r: 7.7, a: 2.85, s: 1.1, w: 1 }, { app: "instagram", r: 7.7, a: 3.95, s: 1.2, w: 1 }, { app: "firefox", r: 7.7, a: 5.1, s: 1.15, w: 1 },
+  { app: "whatsapp", r: 9.5, a: 0.1, s: 1.25, w: 0.82 }, { app: "messages", r: 9.5, a: 1.45, s: 1.15, w: 0.82 }, { app: "spotify", r: 9.5, a: 2.6, s: 1.2, w: 0.82 }, { app: "chrome", r: 9.5, a: 3.75, s: 1.3, w: 0.82, ring: "#F3D9A4" }, { app: "phone", r: 9.5, a: 4.95, s: 1.1, w: 0.82 },
+  { app: "youtube", r: 11.4, a: 0.9, s: 1.2, w: 0.68 }, { app: "telegram", r: 11.4, a: 2.2, s: 1.25, w: 0.68 }, { app: "claude", r: 11.4, a: 3.4, s: 1.3, w: 0.68 }, { app: "photos", r: 11.4, a: 5.3, s: 1.2, w: 0.68 }];
+export const makeSun = () => {
+  const s = scene(), R = rng("space8"), clock = { value: 0 };
+  const sky = new THREE.Mesh(new THREE.SphereGeometry(150, 48, 32), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, vertexShader: "varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }", fragmentShader: `varying vec3 p; ${GRAD} void main(){ float b = dot(p, normalize(vec3(0.35, 0.8, 0.3))); float m = exp(-b * b * 9.0) * (0.45 + 0.55 * n3(p * 5.0) * n3(p * 11.0 + 3.0) * 2.2); vec3 c = vec3(0.0035, 0.0060, 0.0125) + vec3(0.008, 0.017, 0.028) * m + vec3(0.022, 0.014, 0.006) * m * m * n3(p * 8.0); gl_FragColor = vec4(c, 1.0); }` })); sky.renderOrder = -10; sky.frustumCulled = false; s.add(sky);
+  const N = 1500, star = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 8, 6), new THREE.MeshBasicMaterial({ toneMapped: false }), N), M = new THREE.Matrix4(); for (let i = 0; i < N; i++) { const z = R() * 2 - 1, a = R() * 6.283, h = Math.sqrt(1 - z * z), k = 0.05 + 0.15 * Math.pow(R(), 9), v = 0.5 + 1.5 * Math.pow(R(), 3); star.setMatrixAt(i, M.makeScale(k, k, k).setPosition(110 * h * Math.cos(a), 110 * z, 110 * h * Math.sin(a))); star.setColorAt(i, new THREE.Color(R() < 0.3 ? "#ffd9a8" : "#dfeaff").multiplyScalar(v)); } star.frustumCulled = false; s.add(star);
+  const U = { uT: clock }, sun = new THREE.Mesh(ballGeo(SUN_R, 2, 1, 160), new THREE.ShaderMaterial({ toneMapped: false, uniforms: U, vertexShader: "varying vec3 p; varying vec3 vN; varying vec3 vV; void main(){ p = position; vec4 m = modelViewMatrix * vec4(position,1.0); vN = normalMatrix * normal; vV = -m.xyz; gl_Position = projectionMatrix * m; }",
+    fragmentShader: `uniform float uT; varying vec3 p; varying vec3 vN; varying vec3 vV; ${GRAD} void main(){ float nv = max(0.0, dot(normalize(vN), normalize(vV))); vec3 q = p * 1.5; q += 0.7 * vec3(n3(q * 1.3 + uT * 0.5), n3(q * 1.3 + 7.0 - uT * 0.4), n3(q * 1.3 + 13.0)); float f = n3(q * 1.6 + uT * 0.35) * 0.5 + n3(q * 4.1 - uT * 0.6) * 0.32 + n3(q * 9.0) * 0.18; float k = clamp(f * 1.5 - 0.28 + 0.3 * nv, 0.0, 1.0);
+      vec3 c = mix(vec3(0.92, 0.22, 0.015), vec3(1.35, 0.62, 0.08), smoothstep(0.1, 0.5, k)); c = mix(c, vec3(1.9, 1.42, 0.62), smoothstep(0.48, 0.95, k)); c += vec3(1.1, 0.5, 0.1) * pow(1.0 - nv, 3.0); gl_FragColor = vec4(c, 1.0); }` })); sun.position.set(...SUN); s.add(sun);
+  const halo = new THREE.Mesh(new THREE.PlaneGeometry(24, 24), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, vertexShader: "varying vec2 u; void main(){ u = uv * 2.0 - 1.0; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }", fragmentShader: `varying vec2 u; void main(){ float d = length(u) * 12.0 - ${SUN_R.toFixed(2)}; float g = d < 0.0 ? 0.0 : 0.34 * exp(-d * 1.5) + 0.12 * exp(-d * 0.5); g *= smoothstep(1.0, 0.6, length(u)); gl_FragColor = vec4(vec3(1.0, 0.56, 0.18) * g, 1.0); }` })); halo.position.set(...SUN); s.add(halo);
+  const lamp = new THREE.PointLight("#ffc98a", 60, 0, 1.6); lamp.position.set(...SUN); s.add(lamp);
+  const brass = mat(BRASS, { metalness: 1, roughness: 0.25 }); for (const r of [7.7, 9.5, 11.4, 14]) { const m = mesh(new THREE.TorusGeometry(r, 0.028, 12, 360), brass, SUN); m.rotation.x = Math.PI / 2 + TIP; m.castShadow = false; s.add(m); }
+  // loose stones along the rings, so the turning can be seen
+  const rocks = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), mat("#D8B98A", { roughness: 0.9, flatShading: true }), 520), E = new THREE.Euler(), belt = new THREE.Group(); for (let i = 0; i < 520; i++) { const a = R() * 6.283, r = 8.6 + (R() - 0.5) * 0.9, k = 0.02 + 0.07 * Math.pow(R(), 3); M.makeRotationFromEuler(E.set(R() * 6, R() * 6, 0)).scale(new THREE.Vector3(k, k * 0.8, k)).setPosition(Math.sin(a) * r, (R() - 0.5) * 0.25, Math.cos(a) * r); rocks.setMatrixAt(i, M); } rocks.frustumCulled = false; belt.add(rocks); const tip = new THREE.Group(); tip.add(belt); tip.position.set(...SUN); tip.rotation.x = TIP; s.add(tip);
+  const ps = P.map((p) => { const m = appMarble(p.app); m.scale.setScalar(p.s); s.add(m); let ring: THREE.Mesh | undefined; if (p.ring) { ring = mesh(new THREE.RingGeometry(0.5 * p.s * 1.35, 0.5 * p.s * 1.95, 96), mat(p.ring, { roughness: 0.6, side: THREE.DoubleSide })); ring.rotation.set(Math.PI / 2 + 0.45, 0.3, 0); s.add(ring); } return { p, m, ring }; });
+  const world: World = { scene: s, cam: { pos: [0, 5, 14], tgt: [0, 3, 0], fov: 30 }, probe: { at: [0, 3.4, 5], hide: [halo] }, mood: {
+    bg: "#04060b", env: { top: "#1c2a3c", mid: "#0c1420", bot: "#080a10", i: 1, panels: [{ dir: [-0.8, 0.9, 1], w: 9, h: 9, c: "#eaf2ff", i: 4.5 }, { dir: [1, 0.2, 0.7], w: 2.5, h: 12, c: "#9fc4e8", i: 2.2 }] },
+    key: { c: "#eef2ff", i: 2.7, dir: [-0.5, 0.75, 1], soft: 0.07 }, dome: { top: "#a8c0e0", side: "#5d7391", i: 0.7 }, shadow: { at: [0, 3.5, -2], area: 12 }, vignette: 0.28 } };
+  const update = (t: number) => { clock.value = t; const c = eye8(t), w = swing(t); halo.lookAt(...c); belt.rotation.y = w * 0.9; sun.rotation.y = 0.2 * (t - 74);
+    ps.forEach(({ p, m, ring }) => { const q = ringAt(p.r, p.a + w * p.w); m.position.set(...q); m.lookAt(...c); if (ring) ring.position.set(...q); }); };
+  return { world, update };
+};

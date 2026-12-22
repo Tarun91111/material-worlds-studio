@@ -1,0 +1,1 @@
+npx esbuild src/s3/bake.ts --bundle --platform=node --format=esm --external:three --outfile=out/bake3.mjs --log-level=error && node out/bake3.mjs > out/storm.json && cp out/storm.json src/s3/storm.json

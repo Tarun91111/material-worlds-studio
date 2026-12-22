@@ -1,0 +1,30 @@
+{
+ "home_tumble": {
+  "fps": 30,
+  "count": 196
+ },
+ "drawer_shelf": {
+  "fps": 30,
+  "count": 126
+ },
+ "drawer_orbit": {
+  "fps": 30,
+  "count": 117
+ },
+ "drawer_road": {
+  "fps": 30,
+  "count": 120
+ },
+ "drawer_rack": {
+  "fps": 30,
+  "count": 99
+ },
+ "letter": {
+  "fps": 30,
+  "count": 111
+ },
+ "disc_fade": {
+  "fps": 30,
+  "count": 108
+ }
+}

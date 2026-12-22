@@ -1,0 +1,1646 @@
+[
+{
+"word": "Your",
+"start": 0.52,
+"end": 0.78,
+"confidence": 0.9834049344062805
+},
+{
+"word": "home",
+"start": 0.82,
+"end": 1.04,
+"confidence": 0.8285017013549805
+},
+{
+"word": "screen",
+"start": 1.08,
+"end": 1.4,
+"confidence": 0.9823495149612427
+},
+{
+"word": "has",
+"start": 1.44,
+"end": 1.56,
+"confidence": 0.7498136162757874
+},
+{
+"word": "been",
+"start": 1.64,
+"end": 1.8,
+"confidence": 0.979123055934906
+},
+{
+"word": "a",
+"start": 1.84,
+"end": 1.89,
+"confidence": 0.958905041217804
+},
+{
+"word": "flat",
+"start": 2.08,
+"end": 2.42,
+"confidence": 0.976601779460907
+},
+{
+"word": "grid",
+"start": 2.46,
+"end": 2.62,
+"confidence": 0.663478434085846
+},
+{
+"word": "of",
+"start": 2.66,
+"end": 2.78,
+"confidence": 0.9973244071006775
+},
+{
+"word": "icons",
+"start": 2.86,
+"end": 3.24,
+"confidence": 0.8320081830024719
+},
+{
+"word": "for",
+"start": 3.3,
+"end": 3.44,
+"confidence": 0.9733880162239075
+},
+{
+"word": "as",
+"start": 3.64,
+"end": 3.7,
+"confidence": 0.6666609644889832
+},
+{
+"word": "long",
+"start": 3.88,
+"end": 4.1,
+"confidence": 0.7344458103179932
+},
+{
+"word": "as",
+"start": 4.14,
+"end": 4.2,
+"confidence": 0.00023273662372957915
+},
+{
+"word": "you've",
+"start": 4.24,
+"end": 4.4,
+"confidence": 0.9802902340888977
+},
+{
+"word": "owned",
+"start": 4.44,
+"end": 4.56,
+"confidence": 0.4986896216869354
+},
+{
+"word": "a",
+"start": 4.6,
+"end": 4.65,
+"confidence": 0.9588355422019958
+},
+{
+"word": "phone",
+"start": 4.68,
+"end": 4.94,
+"confidence": 0.7465876936912537
+},
+{
+"word": "What",
+"start": 5.86,
+"end": 6.02,
+"confidence": 0.9512141942977905
+},
+{
+"word": "if",
+"start": 6.06,
+"end": 6.12,
+"confidence": 0.9769846796989441
+},
+{
+"word": "your",
+"start": 6.16,
+"end": 6.3,
+"confidence": 0.6008847951889038
+},
+{
+"word": "apps",
+"start": 6.54,
+"end": 6.74,
+"confidence": 0.5721136331558228
+},
+{
+"word": "could",
+"start": 6.82,
+"end": 7.02,
+"confidence": 0.9712778925895691
+},
+{
+"word": "roll",
+"start": 7.14,
+"end": 7.44,
+"confidence": 0.9559498429298401
+},
+{
+"word": "around",
+"start": 7.48,
+"end": 7.78,
+"confidence": 0.959907054901123
+},
+{
+"word": "instead",
+"start": 7.82,
+"end": 8.44,
+"confidence": 0.9974452257156372
+},
+{
+"word": "This",
+"start": 23.59,
+"end": 23.89,
+"confidence": 0.9888685941696167
+},
+{
+"word": "is",
+"start": 24.09,
+"end": 24.25,
+"confidence": 0.993782103061676
+},
+{
+"word": "RollingVerse",
+"start": 24.29,
+"end": 24.85,
+"confidence": 0.9521636962890625
+},
+{
+"word": "a",
+"start": 25.25,
+"end": 25.3,
+"confidence": 0.5051318407058716
+},
+{
+"word": "new",
+"start": 25.43,
+"end": 25.67,
+"confidence": 0.9664708971977234
+},
+{
+"word": "Android",
+"start": 25.79,
+"end": 26.15,
+"confidence": 0.8203137516975403
+},
+{
+"word": "launcher",
+"start": 26.19,
+"end": 26.49,
+"confidence": 0.8882966041564941
+},
+{
+"word": "that",
+"start": 26.53,
+"end": 26.65,
+"confidence": 0.8308143615722656
+},
+{
+"word": "turns",
+"start": 26.69,
+"end": 26.91,
+"confidence": 0.8718046545982361
+},
+{
+"word": "your",
+"start": 26.95,
+"end": 27.05,
+"confidence": 0.45448508858680725
+},
+{
+"word": "apps",
+"start": 27.13,
+"end": 27.27,
+"confidence": 0.40390437841415405
+},
+{
+"word": "into",
+"start": 27.31,
+"end": 27.49,
+"confidence": 0.7782382965087891
+},
+{
+"word": "marbles",
+"start": 27.53,
+"end": 27.93,
+"confidence": 0.9500867128372192
+},
+{
+"word": "Tilt",
+"start": 28.49,
+"end": 28.63,
+"confidence": 0.6616045236587524
+},
+{
+"word": "your",
+"start": 28.67,
+"end": 28.79,
+"confidence": 0.6034215688705444
+},
+{
+"word": "phone",
+"start": 28.83,
+"end": 29.13,
+"confidence": 0.6740371584892273
+},
+{
+"word": "or",
+"start": 29.17,
+"end": 29.25,
+"confidence": 0.4837765693664551
+},
+{
+"word": "give",
+"start": 29.29,
+"end": 29.39,
+"confidence": 0.3998264670372009
+},
+{
+"word": "it",
+"start": 29.43,
+"end": 29.49,
+"confidence": 0.374369353055954
+},
+{
+"word": "a",
+"start": 29.53,
+"end": 29.58,
+"confidence": 0.9247958660125732
+},
+{
+"word": "shake",
+"start": 29.61,
+"end": 29.83,
+"confidence": 0.7174838185310364
+},
+{
+"word": "and",
+"start": 29.93,
+"end": 30.03,
+"confidence": 0.9495248794555664
+},
+{
+"word": "they",
+"start": 30.07,
+"end": 30.21,
+"confidence": 0.823692798614502
+},
+{
+"word": "tumble",
+"start": 30.29,
+"end": 30.67,
+"confidence": 0.8824697136878967
+},
+{
+"word": "right",
+"start": 30.85,
+"end": 31.09,
+"confidence": 0.8597649931907654
+},
+{
+"word": "across",
+"start": 31.21,
+"end": 31.53,
+"confidence": 0.9888730049133301
+},
+{
+"word": "the",
+"start": 31.57,
+"end": 31.65,
+"confidence": 0.998275101184845
+},
+{
+"word": "screen",
+"start": 31.69,
+"end": 31.95,
+"confidence": 0.8723650574684143
+},
+{
+"word": "And",
+"start": 33.07,
+"end": 33.25,
+"confidence": 0.9944052696228027
+},
+{
+"word": "you",
+"start": 33.31,
+"end": 33.51,
+"confidence": 0.7652910947799683
+},
+{
+"word": "get",
+"start": 33.65,
+"end": 33.77,
+"confidence": 0.8878865838050842
+},
+{
+"word": "to",
+"start": 33.81,
+"end": 33.87,
+"confidence": 0.8960598111152649
+},
+{
+"word": "pick",
+"start": 33.91,
+"end": 34.05,
+"confidence": 0.8320197463035583
+},
+{
+"word": "the",
+"start": 34.09,
+"end": 34.17,
+"confidence": 0.6272260546684265
+},
+{
+"word": "world",
+"start": 34.21,
+"end": 34.39,
+"confidence": 0.9163562059402466
+},
+{
+"word": "they",
+"start": 34.43,
+"end": 34.53,
+"confidence": 0.7999186515808105
+},
+{
+"word": "live",
+"start": 34.57,
+"end": 34.75,
+"confidence": 0.9282965660095215
+},
+{
+"word": "in",
+"start": 34.79,
+"end": 34.89,
+"confidence": 0.9986844062805176
+},
+{
+"word": "A",
+"start": 35.73,
+"end": 35.79,
+"confidence": 0.9102942943572998
+},
+{
+"word": "shelf",
+"start": 35.85,
+"end": 36.11,
+"confidence": 0.8538845777511597
+},
+{
+"word": "of",
+"start": 36.17,
+"end": 36.23,
+"confidence": 0.9997685551643372
+},
+{
+"word": "plush",
+"start": 36.29,
+"end": 36.55,
+"confidence": 0.829597532749176
+},
+{
+"word": "teddies",
+"start": 36.65,
+"end": 37.33,
+"confidence": 0.7361850738525391
+},
+{
+"word": "an",
+"start": 38.11,
+"end": 38.17,
+"confidence": 0.34339800477027893
+},
+{
+"word": "aquarium",
+"start": 38.21,
+"end": 39.15,
+"confidence": 0.8573132157325745
+},
+{
+"word": "a",
+"start": 39.19,
+"end": 39.24,
+"confidence": 0.49999383091926575
+},
+{
+"word": "tiny",
+"start": 39.93,
+"end": 40.19,
+"confidence": 0.8036578893661499
+},
+{
+"word": "solar",
+"start": 40.23,
+"end": 40.47,
+"confidence": 0.6030623316764832
+},
+{
+"word": "system",
+"start": 40.53,
+"end": 40.81,
+"confidence": 0.8914865851402283
+},
+{
+"word": "Spin",
+"start": 41.69,
+"end": 41.91,
+"confidence": 0.8014988899230957
+},
+{
+"word": "them",
+"start": 41.99,
+"end": 42.11,
+"confidence": 0.8979318737983704
+},
+{
+"word": "on",
+"start": 42.17,
+"end": 42.23,
+"confidence": 0.6901218295097351
+},
+{
+"word": "a",
+"start": 42.27,
+"end": 42.32,
+"confidence": 0.990148663520813
+},
+{
+"word": "vinyl",
+"start": 42.35,
+"end": 42.63,
+"confidence": 0.8420411348342896
+},
+{
+"word": "record",
+"start": 42.73,
+"end": 43.35,
+"confidence": 0.9982151389122009
+},
+{
+"word": "bounce",
+"start": 43.91,
+"end": 44.15,
+"confidence": 0.8349449634552002
+},
+{
+"word": "them",
+"start": 44.19,
+"end": 44.29,
+"confidence": 0.39986711740493774
+},
+{
+"word": "through",
+"start": 44.33,
+"end": 44.53,
+"confidence": 0.9847551584243774
+},
+{
+"word": "a",
+"start": 44.57,
+"end": 44.62,
+"confidence": 0.5268568396568298
+},
+{
+"word": "Newton's",
+"start": 44.65,
+"end": 44.93,
+"confidence": 0.7968012690544128
+},
+{
+"word": "cradle",
+"start": 45.03,
+"end": 45.45,
+"confidence": 0.9491096138954163
+},
+{
+"word": "float",
+"start": 46.13,
+"end": 46.35,
+"confidence": 0.870127260684967
+},
+{
+"word": "them",
+"start": 46.39,
+"end": 46.49,
+"confidence": 0.8015936613082886
+},
+{
+"word": "with",
+"start": 46.53,
+"end": 46.63,
+"confidence": 0.9075382351875305
+},
+{
+"word": "balloons",
+"start": 46.69,
+"end": 47.19,
+"confidence": 0.9998155832290649
+},
+{
+"word": "or",
+"start": 47.81,
+"end": 47.91,
+"confidence": 0.8243184089660645
+},
+{
+"word": "ride",
+"start": 47.95,
+"end": 48.07,
+"confidence": 0.4887183606624603
+},
+{
+"word": "a",
+"start": 48.11,
+"end": 48.16,
+"confidence": 0.6946399211883545
+},
+{
+"word": "Ferris",
+"start": 48.19,
+"end": 48.41,
+"confidence": 0.42501574754714966
+},
+{
+"word": "wheel",
+"start": 48.45,
+"end": 48.65,
+"confidence": 0.6721420884132385
+},
+{
+"word": "Thirty-two",
+"start": 49.49,
+"end": 50.03,
+"confidence": 0.8969378471374512
+},
+{
+"word": "worlds",
+"start": 50.09,
+"end": 50.37,
+"confidence": 0.800778329372406
+},
+{
+"word": "in",
+"start": 50.41,
+"end": 50.47,
+"confidence": 0.44210830330848694
+},
+{
+"word": "all",
+"start": 50.55,
+"end": 50.69,
+"confidence": 0.9454130530357361
+},
+{
+"word": "Your",
+"start": 51.67,
+"end": 51.81,
+"confidence": 0.7949098348617554
+},
+{
+"word": "apps",
+"start": 51.89,
+"end": 52.03,
+"confidence": 0.4949251115322113
+},
+{
+"word": "get",
+"start": 52.07,
+"end": 52.19,
+"confidence": 0.7500452995300293
+},
+{
+"word": "company",
+"start": 52.23,
+"end": 52.59,
+"confidence": 0.853873074054718
+},
+{
+"word": "too",
+"start": 52.63,
+"end": 52.83,
+"confidence": 0.938285231590271
+},
+{
+"word": "There",
+"start": 53.47,
+"end": 53.61,
+"confidence": 0.9611474871635437
+},
+{
+"word": "are",
+"start": 53.65,
+"end": 53.73,
+"confidence": 0.7502392530441284
+},
+{
+"word": "marbles",
+"start": 53.77,
+"end": 54.05,
+"confidence": 0.9500173330307007
+},
+{
+"word": "for",
+"start": 54.09,
+"end": 54.29,
+"confidence": 0.9391442537307739
+},
+{
+"word": "notifications",
+"start": 54.33,
+"end": 55.43,
+"confidence": 0.9520056247711182
+},
+{
+"word": "Wi-Fi",
+"start": 55.55,
+"end": 55.85,
+"confidence": 0.6375535130500793
+},
+{
+"word": "Bluetooth",
+"start": 56.29,
+"end": 56.89,
+"confidence": 0.908927857875824
+},
+{
+"word": "notes",
+"start": 57.07,
+"end": 57.41,
+"confidence": 0.8644046187400818
+},
+{
+"word": "weather",
+"start": 57.71,
+"end": 58.03,
+"confidence": 0.8983412981033325
+},
+{
+"word": "and",
+"start": 58.21,
+"end": 58.31,
+"confidence": 0.7488115429878235
+},
+{
+"word": "photos",
+"start": 58.41,
+"end": 58.81,
+"confidence": 0.9549595713615417
+},
+{
+"word": "right",
+"start": 59.29,
+"end": 59.45,
+"confidence": 0.8403528332710266
+},
+{
+"word": "alongside",
+"start": 59.49,
+"end": 59.97,
+"confidence": 0.9116514325141907
+},
+{
+"word": "Type",
+"start": 60.07,
+"end": 60.33,
+"confidence": 0.9280431866645813
+},
+{
+"word": "AI",
+"start": 60.41,
+"end": 60.65,
+"confidence": 0.6950975656509399
+},
+{
+"word": "and",
+"start": 60.85,
+"end": 60.95,
+"confidence": 0.9973368644714355
+},
+{
+"word": "Voice",
+"start": 60.99,
+"end": 61.25,
+"confidence": 0.8492304682731628
+},
+{
+"word": "AI",
+"start": 61.31,
+"end": 61.51,
+"confidence": 0.6908977031707764
+},
+{
+"word": "Forty-two",
+"start": 62.33,
+"end": 62.85,
+"confidence": 0.9479911923408508
+},
+{
+"word": "marbles",
+"start": 62.89,
+"end": 63.23,
+"confidence": 0.8970784544944763
+},
+{
+"word": "altogether",
+"start": 63.31,
+"end": 63.75,
+"confidence": 0.9974839091300964
+},
+{
+"word": "Now",
+"start": 64.93,
+"end": 65.15,
+"confidence": 0.8016266822814941
+},
+{
+"word": "version",
+"start": 65.41,
+"end": 65.75,
+"confidence": 0.8596585392951965
+},
+{
+"word": "zero",
+"start": 65.83,
+"end": 66.09,
+"confidence": 0.6467636823654175
+},
+{
+"word": "point",
+"start": 66.15,
+"end": 66.33,
+"confidence": 0.8286104202270508
+},
+{
+"word": "two",
+"start": 66.37,
+"end": 66.47,
+"confidence": 0.4936043322086334
+},
+{
+"word": "is",
+"start": 66.51,
+"end": 66.57,
+"confidence": 0.5501189231872559
+},
+{
+"word": "out",
+"start": 66.63,
+"end": 66.75,
+"confidence": 0.8923459053039551
+},
+{
+"word": "and",
+"start": 66.95,
+"end": 67.05,
+"confidence": 0.9706351161003113
+},
+{
+"word": "it",
+"start": 67.09,
+"end": 67.15,
+"confidence": 0.9987010955810547
+},
+{
+"word": "changes",
+"start": 67.31,
+"end": 67.79,
+"confidence": 0.9906435012817383
+},
+{
+"word": "how",
+"start": 67.83,
+"end": 67.95,
+"confidence": 0.9951617121696472
+},
+{
+"word": "you",
+"start": 67.99,
+"end": 68.07,
+"confidence": 0.49934470653533936
+},
+{
+"word": "browse",
+"start": 68.11,
+"end": 68.37,
+"confidence": 0.9810760021209717
+},
+{
+"word": "them",
+"start": 68.41,
+"end": 68.53,
+"confidence": 0.801982045173645
+},
+{
+"word": "The",
+"start": 69.53,
+"end": 69.67,
+"confidence": 0.9365073442459106
+},
+{
+"word": "app",
+"start": 69.77,
+"end": 69.87,
+"confidence": 0.4832930564880371
+},
+{
+"word": "drawer",
+"start": 69.91,
+"end": 70.17,
+"confidence": 0.6100381016731262
+},
+{
+"word": "now",
+"start": 70.33,
+"end": 70.49,
+"confidence": 0.9212799072265625
+},
+{
+"word": "matches",
+"start": 70.59,
+"end": 70.87,
+"confidence": 0.8804773092269897
+},
+{
+"word": "your",
+"start": 70.91,
+"end": 71.03,
+"confidence": 0.8826311230659485
+},
+{
+"word": "world",
+"start": 71.07,
+"end": 71.33,
+"confidence": 0.8726766109466553
+},
+{
+"word": "Teddies",
+"start": 72.11,
+"end": 72.47,
+"confidence": 0.7877355217933655
+},
+{
+"word": "line",
+"start": 72.51,
+"end": 72.69,
+"confidence": 0.8471598625183105
+},
+{
+"word": "up",
+"start": 72.73,
+"end": 72.79,
+"confidence": 0.6683580279350281
+},
+{
+"word": "on",
+"start": 72.85,
+"end": 72.95,
+"confidence": 0.9981986284255981
+},
+{
+"word": "shelves",
+"start": 73.01,
+"end": 73.55,
+"confidence": 0.976668119430542
+},
+{
+"word": "and",
+"start": 74.39,
+"end": 74.49,
+"confidence": 0.9839141368865967
+},
+{
+"word": "planets",
+"start": 74.53,
+"end": 74.89,
+"confidence": 0.8612957000732422
+},
+{
+"word": "circle",
+"start": 74.93,
+"end": 75.19,
+"confidence": 0.9581565856933594
+},
+{
+"word": "a",
+"start": 75.23,
+"end": 75.29,
+"confidence": 0.9355872273445129
+},
+{
+"word": "sun",
+"start": 75.33,
+"end": 75.49,
+"confidence": 0.4930195212364197
+},
+{
+"word": "On",
+"start": 76.61,
+"end": 76.69,
+"confidence": 0.999699592590332
+},
+{
+"word": "the",
+"start": 76.73,
+"end": 76.83,
+"confidence": 0.9987808465957642
+},
+{
+"word": "road",
+"start": 76.87,
+"end": 77.19,
+"confidence": 0.9629442095756531
+},
+{
+"word": "you",
+"start": 77.33,
+"end": 77.47,
+"confidence": 0.7816654443740845
+},
+{
+"word": "drive",
+"start": 77.51,
+"end": 77.85,
+"confidence": 0.9982427954673767
+},
+{
+"word": "straight",
+"start": 77.93,
+"end": 78.37,
+"confidence": 0.9719722867012024
+},
+{
+"word": "to",
+"start": 78.41,
+"end": 78.47,
+"confidence": 0.3384665548801422
+},
+{
+"word": "your",
+"start": 78.51,
+"end": 78.63,
+"confidence": 0.9276193976402283
+},
+{
+"word": "apps",
+"start": 78.73,
+"end": 78.93,
+"confidence": 0.7943373918533325
+},
+{
+"word": "On",
+"start": 79.83,
+"end": 79.91,
+"confidence": 0.7689865231513977
+},
+{
+"word": "the",
+"start": 79.95,
+"end": 80.05,
+"confidence": 0.9993983507156372
+},
+{
+"word": "billiard",
+"start": 80.09,
+"end": 80.45,
+"confidence": 0.8963024020195007
+},
+{
+"word": "table",
+"start": 80.49,
+"end": 80.85,
+"confidence": 0.9097127914428711
+},
+{
+"word": "you",
+"start": 81.07,
+"end": 81.17,
+"confidence": 0.7498859167098999
+},
+{
+"word": "flick",
+"start": 81.29,
+"end": 81.51,
+"confidence": 0.8261319994926453
+},
+{
+"word": "to",
+"start": 81.57,
+"end": 81.65,
+"confidence": 0.7371723055839539
+},
+{
+"word": "the",
+"start": 81.69,
+"end": 81.77,
+"confidence": 0.9969649314880371
+},
+{
+"word": "next",
+"start": 81.81,
+"end": 81.99,
+"confidence": 0.9955312013626099
+},
+{
+"word": "rack",
+"start": 82.03,
+"end": 82.25,
+"confidence": 0.9842998385429382
+},
+{
+"word": "Ten",
+"start": 83.11,
+"end": 83.45,
+"confidence": 0.999218761920929
+},
+{
+"word": "different",
+"start": 83.57,
+"end": 83.87,
+"confidence": 0.8196545243263245
+},
+{
+"word": "drawers",
+"start": 83.91,
+"end": 84.17,
+"confidence": 0.8668389320373535
+},
+{
+"word": "in",
+"start": 84.23,
+"end": 84.31,
+"confidence": 0.9254403710365295
+},
+{
+"word": "total",
+"start": 84.35,
+"end": 84.65,
+"confidence": 0.9821459054946899
+},
+{
+"word": "Pick",
+"start": 85.49,
+"end": 85.65,
+"confidence": 0.8409364223480225
+},
+{
+"word": "a",
+"start": 85.69,
+"end": 85.74,
+"confidence": 0.9887261390686035
+},
+{
+"word": "letter",
+"start": 85.77,
+"end": 86.03,
+"confidence": 0.9930151104927063
+},
+{
+"word": "and",
+"start": 86.23,
+"end": 86.31,
+"confidence": 0.6667834520339966
+},
+{
+"word": "every",
+"start": 86.53,
+"end": 86.73,
+"confidence": 0.977868378162384
+},
+{
+"word": "app",
+"start": 86.79,
+"end": 86.91,
+"confidence": 0.49896082282066345
+},
+{
+"word": "under",
+"start": 86.97,
+"end": 87.15,
+"confidence": 0.9539178013801575
+},
+{
+"word": "it",
+"start": 87.19,
+"end": 87.25,
+"confidence": 0.7182460427284241
+},
+{
+"word": "comes",
+"start": 87.29,
+"end": 87.53,
+"confidence": 0.9966842532157898
+},
+{
+"word": "right",
+"start": 87.61,
+"end": 87.79,
+"confidence": 0.7803535461425781
+},
+{
+"word": "to",
+"start": 87.83,
+"end": 87.89,
+"confidence": 0.3334503471851349
+},
+{
+"word": "you",
+"start": 87.93,
+"end": 88.05,
+"confidence": 0.8425036668777466
+},
+{
+"word": "Each",
+"start": 89.49,
+"end": 89.63,
+"confidence": 0.8308202624320984
+},
+{
+"word": "jar",
+"start": 89.69,
+"end": 89.97,
+"confidence": 0.7970133423805237
+},
+{
+"word": "can",
+"start": 90.03,
+"end": 90.17,
+"confidence": 0.9481216073036194
+},
+{
+"word": "also",
+"start": 90.25,
+"end": 90.51,
+"confidence": 0.9891542196273804
+},
+{
+"word": "live",
+"start": 90.55,
+"end": 90.69,
+"confidence": 0.970939040184021
+},
+{
+"word": "in",
+"start": 90.73,
+"end": 90.79,
+"confidence": 0.6665131449699402
+},
+{
+"word": "its",
+"start": 90.83,
+"end": 90.93,
+"confidence": 0.7858557105064392
+},
+{
+"word": "own",
+"start": 90.97,
+"end": 91.07,
+"confidence": 0.749424159526825
+},
+{
+"word": "world",
+"start": 91.15,
+"end": 91.49,
+"confidence": 0.9601295590400696
+},
+{
+"word": "Keep",
+"start": 91.99,
+"end": 92.15,
+"confidence": 0.8877379298210144
+},
+{
+"word": "your",
+"start": 92.19,
+"end": 92.37,
+"confidence": 0.9980853796005249
+},
+{
+"word": "Home",
+"start": 92.41,
+"end": 92.65,
+"confidence": 0.7997083067893982
+},
+{
+"word": "jar",
+"start": 92.71,
+"end": 93.03,
+"confidence": 0.7942761778831482
+},
+{
+"word": "as",
+"start": 93.09,
+"end": 93.15,
+"confidence": 0.4330012798309326
+},
+{
+"word": "an",
+"start": 93.21,
+"end": 93.27,
+"confidence": 0.995953381061554
+},
+{
+"word": "aquarium",
+"start": 93.31,
+"end": 94.07,
+"confidence": 0.8535656929016113
+},
+{
+"word": "run",
+"start": 94.51,
+"end": 94.67,
+"confidence": 0.8210524320602417
+},
+{
+"word": "your",
+"start": 94.71,
+"end": 94.89,
+"confidence": 0.9965673089027405
+},
+{
+"word": "Work",
+"start": 94.97,
+"end": 95.21,
+"confidence": 0.8599616885185242
+},
+{
+"word": "jar",
+"start": 95.25,
+"end": 95.55,
+"confidence": 0.4258114993572235
+},
+{
+"word": "on",
+"start": 95.73,
+"end": 95.89,
+"confidence": 0.9579242467880249
+},
+{
+"word": "clockwork",
+"start": 95.95,
+"end": 96.37,
+"confidence": 0.8620728850364685
+},
+{
+"word": "gears",
+"start": 96.41,
+"end": 96.81,
+"confidence": 0.8492990732192993
+},
+{
+"word": "and",
+"start": 97.33,
+"end": 97.41,
+"confidence": 0.9702083468437195
+},
+{
+"word": "leave",
+"start": 97.45,
+"end": 97.59,
+"confidence": 0.9204537272453308
+},
+{
+"word": "your",
+"start": 97.63,
+"end": 97.73,
+"confidence": 0.43057894706726074
+},
+{
+"word": "Focus",
+"start": 97.79,
+"end": 98.07,
+"confidence": 0.8024116158485413
+},
+{
+"word": "jar",
+"start": 98.11,
+"end": 98.29,
+"confidence": 0.5151223540306091
+},
+{
+"word": "as",
+"start": 98.43,
+"end": 98.53,
+"confidence": 0.9535453915596008
+},
+{
+"word": "a",
+"start": 98.57,
+"end": 98.63,
+"confidence": 0.9983484148979187
+},
+{
+"word": "quiet",
+"start": 98.71,
+"end": 99.13,
+"confidence": 0.9541072845458984
+},
+{
+"word": "garden",
+"start": 99.17,
+"end": 99.47,
+"confidence": 0.8731257319450378
+},
+{
+"word": "of",
+"start": 99.51,
+"end": 99.65,
+"confidence": 0.9094441533088684
+},
+{
+"word": "zen",
+"start": 99.69,
+"end": 99.95,
+"confidence": 0.7492240071296692
+},
+{
+"word": "sand",
+"start": 99.99,
+"end": 100.29,
+"confidence": 0.7982614636421204
+},
+{
+"word": "A",
+"start": 101.27,
+"end": 101.32,
+"confidence": 0.4992881119251251
+},
+{
+"word": "few",
+"start": 101.37,
+"end": 101.57,
+"confidence": 0.8008343577384949
+},
+{
+"word": "small",
+"start": 101.63,
+"end": 101.87,
+"confidence": 0.9852742552757263
+},
+{
+"word": "things",
+"start": 101.91,
+"end": 102.07,
+"confidence": 0.7472940683364868
+},
+{
+"word": "you",
+"start": 102.11,
+"end": 102.21,
+"confidence": 0.47767722606658936
+},
+{
+"word": "asked",
+"start": 102.25,
+"end": 102.41,
+"confidence": 0.8408544659614563
+},
+{
+"word": "for",
+"start": 102.45,
+"end": 102.59,
+"confidence": 0.5759638547897339
+},
+{
+"word": "made",
+"start": 102.63,
+"end": 102.77,
+"confidence": 0.3976846933364868
+},
+{
+"word": "it",
+"start": 102.81,
+"end": 102.87,
+"confidence": 0.7619178891181946
+},
+{
+"word": "in",
+"start": 102.91,
+"end": 102.99,
+"confidence": 0.7414664030075073
+},
+{
+"word": "too",
+"start": 103.03,
+"end": 103.19,
+"confidence": 0.5510664582252502
+},
+{
+"word": "Hide",
+"start": 103.87,
+"end": 104.05,
+"confidence": 0.8511120080947876
+},
+{
+"word": "the",
+"start": 104.09,
+"end": 104.17,
+"confidence": 0.8078252673149109
+},
+{
+"word": "status",
+"start": 104.21,
+"end": 104.59,
+"confidence": 0.8691927194595337
+},
+{
+"word": "bar",
+"start": 104.63,
+"end": 105.07,
+"confidence": 0.7916179895401001
+},
+{
+"word": "fade",
+"start": 105.37,
+"end": 105.59,
+"confidence": 0.7990365624427795
+},
+{
+"word": "the",
+"start": 105.63,
+"end": 105.71,
+"confidence": 0.9956535696983337
+},
+{
+"word": "vinyl",
+"start": 105.75,
+"end": 106.03,
+"confidence": 0.6935745477676392
+},
+{
+"word": "disc",
+"start": 106.09,
+"end": 106.43,
+"confidence": 0.7630583047866821
+},
+{
+"word": "and",
+"start": 106.95,
+"end": 107.07,
+"confidence": 0.9865116477012634
+},
+{
+"word": "switch",
+"start": 107.11,
+"end": 107.35,
+"confidence": 0.8838342428207397
+},
+{
+"word": "the",
+"start": 107.39,
+"end": 107.47,
+"confidence": 0.501839280128479
+},
+{
+"word": "weather",
+"start": 107.51,
+"end": 107.73,
+"confidence": 0.8938484191894531
+},
+{
+"word": "to",
+"start": 107.77,
+"end": 107.87,
+"confidence": 0.9996781945228577
+},
+{
+"word": "Fahrenheit",
+"start": 107.91,
+"end": 108.41,
+"confidence": 0.8097665309906006
+},
+{
+"word": "It's",
+"start": 108.91,
+"end": 109.01,
+"confidence": 0.6641770601272583
+},
+{
+"word": "all",
+"start": 109.05,
+"end": 109.17,
+"confidence": 0.4840458333492279
+},
+{
+"word": "right",
+"start": 109.21,
+"end": 109.33,
+"confidence": 0.5011664032936096
+},
+{
+"word": "there",
+"start": 109.37,
+"end": 109.53,
+"confidence": 0.762590765953064
+},
+{
+"word": "in",
+"start": 109.57,
+"end": 109.63,
+"confidence": 0.8648459315299988
+},
+{
+"word": "Settings",
+"start": 109.67,
+"end": 109.99,
+"confidence": 0.899721086025238
+},
+{
+"word": "RollingVerse",
+"start": 111.27,
+"end": 111.95,
+"confidence": 0.9805564880371094
+},
+{
+"word": "Your",
+"start": 112.81,
+"end": 113.07,
+"confidence": 0.9302208423614502
+},
+{
+"word": "world",
+"start": 113.13,
+"end": 113.43,
+"confidence": 0.8741466999053955
+},
+{
+"word": "your",
+"start": 114.11,
+"end": 114.41,
+"confidence": 0.9649224281311035
+},
+{
+"word": "apps",
+"start": 114.57,
+"end": 114.79,
+"confidence": 0.5706177353858948
+},
+{
+"word": "your",
+"start": 115.47,
+"end": 115.79,
+"confidence": 0.9916509985923767
+},
+{
+"word": "rules",
+"start": 115.91,
+"end": 116.29,
+"confidence": 0.9885779619216919
+},
+{
+"word": "Join",
+"start": 117.06,
+"end": 117.32,
+"confidence": 0.8258375525474548
+},
+{
+"word": "the",
+"start": 117.38,
+"end": 117.46,
+"confidence": 0.993273138999939
+},
+{
+"word": "closed",
+"start": 117.5,
+"end": 117.84,
+"confidence": 0.992863118648529
+},
+{
+"word": "test",
+"start": 117.9,
+"end": 118.22,
+"confidence": 0.9563384652137756
+},
+{
+"word": "at",
+"start": 118.34,
+"end": 118.4,
+"confidence": 0.4350486695766449
+},
+{
+"word": "the",
+"start": 118.44,
+"end": 118.52,
+"confidence": 0.7862273454666138
+},
+{
+"word": "link",
+"start": 118.56,
+"end": 118.7,
+"confidence": 0.798634946346283
+},
+{
+"word": "below",
+"start": 118.76,
+"end": 119.08,
+"confidence": 0.9702690839767456
+}
+]

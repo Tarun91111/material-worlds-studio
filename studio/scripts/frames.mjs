@@ -1,0 +1,7 @@
+// Checks that the finished segments join without a gap or overlap. usage (from studio/): node scripts/frames.mjs
+import { execFileSync } from "node:child_process"; import fs from "node:fs";
+const T = JSON.parse(fs.readFileSync("src/film/times.json")), order = ["1_open", "2_run", "3_run", "1_jar", "5_worlds", "6_worlds", "7_company", "8a_drawers", "8b_drawers", "8c_drawers", "9a_letter", "9b_jars", "9c_small", "10_end"]; let next = 0, bad = 0;
+for (const id of order) { const f = `../out/seg/${id}.mp4`, [a, b] = T[id].map((s) => Math.round(s * 30)); if (!fs.existsSync(f)) { console.log("MISSING", id); bad++; next = b; continue; }
+  const [c, ...q] = [execFileSync("ffprobe", ["-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", f]).toString().trim(), execFileSync("ffprobe", ["-v", "error", "-select_streams", "v", "-show_entries", "stream=codec_name,width,height,pix_fmt,color_space,color_range,r_frame_rate", "-of", "csv=p=0", f]).toString().trim(), execFileSync("ffprobe", ["-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", f]).toString().trim() || "no sound"];
+  const n = Number(c), ok = a === next && n === b - a; if (!ok) bad++; console.log(`| \`${id}.mp4\` | ${a} | ${a + n - 1} | ${n} |`, ok ? "ok" : "WRONG", q.join(" ")); next = a + n; }
+console.log("total", next, "last frame", next - 1, bad ? "NOT WHOLE" : "whole, no gap, no overlap");

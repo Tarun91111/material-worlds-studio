@@ -1,0 +1,31 @@
+{
+  "name": "material-worlds-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Material Worlds: a 3D video style built in code (Remotion + three.js).",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts --port=3260",
+    "still": "remotion still src/index.ts --port=3260",
+    "render": "remotion render src/index.ts --port=3260",
+    "typecheck": "tsc --noEmit",
+    "setup": "python scripts/make_placeholders.py"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.4.2",
+    "@remotion/cli": "4.0.538",
+    "@remotion/media-utils": "4.0.538",
+    "@remotion/renderer": "4.0.538",
+    "@remotion/three": "4.0.538",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.538",
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "@types/node": "20.12.14",
+    "@types/react": "19.2.7",
+    "@types/three": "0.181.0",
+    "typescript": "5.9.3"
+  }
+}

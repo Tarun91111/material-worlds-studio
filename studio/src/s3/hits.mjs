@@ -1,0 +1,12 @@
+// Writes ../out/review/3_hits.json for the sound part. Run (from studio/): sh src/s3/hits.sh
+import fs from "node:fs";
+import * as I from "./ice.ts"; import * as L from "./lava.ts"; import * as C from "./candy.ts"; import * as S from "./silence.ts";
+const H = [], r = (x, n = 3) => +x.toFixed(n), add = (t, kind, strength, note, end) => H.push({ t: r(t), ...(end ? { end: r(end) } : {}), kind, strength: r(strength, 2), ...(note ? { note } : {}) });
+add(16.14, "wind", 0.5, "out of the dark, along a frozen waterfall; rolling on ice until the lake", I.T_LAKE); add(I.T_LAKE, "ice-touch", 0.85, "foot of the fall: the Orb shoots onto the lake");
+I.RIVALS.forEach((q, i) => { let t = 16.1; while (I.rivalAt(i, t)[1] > 0.51) t += 1 / 480; add(t, "ice-touch", 0.3, `${q.app} marble reaches the lake beside it`); });
+add(16.68, "ice-spray", 1, "the carve: scrape swells to 17.02, then fades", 17.36); add(17.05, "melt", 0.4, "sunrise, the ice softens", 17.6);
+add(I.SINK0 + 0.02, "wax-plunge", 0.95, "sinks into the wax; the sound goes under with it at 17.70"); add(17.8, "wax-stretch", 0.4, "slow, muffled: hangs on a long thread of wax", L.SNAP); add(L.SNAP, "wax-snap", 0.6, "the thread lets go, soft plop and wobble"); add(19.46, "wax-rise", 0.6, "a blob of wax rises across the lens", 19.6);
+add(C.C0, "burst", 1, "pops out of the wax into the gumball machine: candy rattle, loud, falling off until 20.9", 20.9); add(C.LANDS, "chute-land", 0.85, "lands in the plastic chute, rolls faster and faster until the mouth", S.OUT);
+C.JOINTS.forEach((a, i) => add(C.timeAt(a), "chute-click", 0.45 + 0.08 * i, "joint of the chute")); add(C.timeAt(C.PIPE), "pipe-in", 0.6, "into the closed pipe: hollow sound"); add(S.OUT, "pipe-out", 0.8, "out of the mouth, everything stops"); add(21.12, "silence", 0, "true silence from here to the clink; a tiny blink at 22.16 (0.1 at most)", 23.2);
+add(22.16, "blink", 0.1); add(S.APEX, "fall", 0.15, "starts to drop, no sound or the faintest air", 23.2); add(23.2, "clink", 1, "THE clink: the Orb hits the empty glass jar"); add(23.2 + (2 * 4.2) / 18, "clink", 0.3, "second small bounce (falls in 1_jar, after the cut at 23.59)"); add(23.2 + (2 * 4.2) / 18 + (2 * 1.1) / 18, "clink", 0.1, "third, tiny (in 1_jar)");
+H.sort((a, b) => a.t - b.t); fs.writeFileSync("../out/review/3_hits.json", JSON.stringify({ clock: "seconds on the video's clock; segment 3_run starts at 16.1 (frame 483)", strength: "0..1; `end` = a sound that lasts", hits: H }, null, 1)); console.log(H.map((h) => `${h.t} ${h.kind} ${h.strength}`).join("\n"));

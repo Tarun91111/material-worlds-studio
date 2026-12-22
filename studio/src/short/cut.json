@@ -1,0 +1,483 @@
+{
+ "frames": 1647,
+ "voice": [
+  {
+   "line": 0,
+   "text": "Your home screen has been a flat grid of icons for as long as you've owned a phone.",
+   "film": [
+    0.52,
+    4.94
+   ],
+   "off": 0,
+   "at": [
+    0.52,
+    4.94
+   ]
+  },
+  {
+   "line": 1,
+   "text": "What if your apps could roll around instead?",
+   "film": [
+    5.86,
+    8.44
+   ],
+   "off": 21,
+   "at": [
+    5.16,
+    7.74
+   ]
+  },
+  {
+   "line": 2,
+   "text": "This is RollingVerse, a new Android launcher that turns your apps into marbles.",
+   "film": [
+    23.59,
+    27.93
+   ],
+   "off": 309,
+   "at": [
+    13.29,
+    17.63
+   ]
+  },
+  {
+   "line": 4,
+   "text": "And you get to pick the world they live in.",
+   "film": [
+    33.07,
+    34.89
+   ],
+   "off": 456,
+   "at": [
+    17.87,
+    19.69
+   ]
+  },
+  {
+   "line": 5,
+   "text": "A shelf of plush teddies, an aquarium, a tiny solar system.",
+   "film": [
+    35.73,
+    40.81
+   ],
+   "off": 468,
+   "at": [
+    20.13,
+    25.21
+   ]
+  },
+  {
+   "line": 7,
+   "text": "Thirty-two worlds in all.",
+   "film": [
+    49.49,
+    50.69
+   ],
+   "off": 721,
+   "at": [
+    25.4567,
+    26.6567
+   ]
+  },
+  {
+   "line": 11,
+   "text": "Now version zero point two is out, and it changes how you browse them.",
+   "film": [
+    64.93,
+    68.53
+   ],
+   "off": 1140,
+   "at": [
+    26.93,
+    30.53
+   ]
+  },
+  {
+   "line": 12,
+   "text": "The app drawer now matches your world.",
+   "film": [
+    69.53,
+    71.33
+   ],
+   "off": 1162,
+   "at": [
+    30.7967,
+    32.5967
+   ]
+  },
+  {
+   "line": 13,
+   "text": "Teddies line up on shelves, and planets circle a sun.",
+   "film": [
+    72.11,
+    75.49
+   ],
+   "off": 1176,
+   "at": [
+    32.91,
+    36.29
+   ]
+  },
+  {
+   "line": 14,
+   "text": "On the road, you drive straight to your apps.",
+   "film": [
+    76.61,
+    78.93
+   ],
+   "off": 1200,
+   "at": [
+    36.61,
+    38.93
+   ]
+  },
+  {
+   "line": 16,
+   "text": "Ten different drawers in total.",
+   "film": [
+    83.11,
+    84.65
+   ],
+   "off": 1318,
+   "at": [
+    39.1767,
+    40.7167
+   ]
+  },
+  {
+   "line": 17,
+   "text": "Pick a letter, and every app under it comes right to you.",
+   "film": [
+    85.49,
+    88.05
+   ],
+   "off": 1335,
+   "at": [
+    40.99,
+    43.55
+   ]
+  },
+  {
+   "line": 18,
+   "text": "Each jar can also live in its own world.",
+   "film": [
+    89.49,
+    91.49
+   ],
+   "off": 1369,
+   "at": [
+    43.8567,
+    45.8567
+   ]
+  },
+  {
+   "line": 23,
+   "text": "RollingVerse.",
+   "film": [
+    111.27,
+    111.95
+   ],
+   "off": 1952,
+   "at": [
+    46.2033,
+    46.8833
+   ]
+  },
+  {
+   "line": 24,
+   "text": "Your world, your apps, your rules.",
+   "film": [
+    112.81,
+    116.29
+   ],
+   "off": 1964,
+   "at": [
+    47.3433,
+    50.8233
+   ]
+  },
+  {
+   "line": 25,
+   "text": "Join the closed test at the link below.",
+   "film": [
+    117.06,
+    119.08
+   ],
+   "off": 1972,
+   "at": [
+    51.3267,
+    53.3467
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "short_01_hook",
+   "first": 0,
+   "frames": 237,
+   "parts": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      147,
+      147
+     ],
+     [
+      165,
+      186
+     ],
+     [
+      237,
+      258
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_02_run",
+   "first": 237,
+   "frames": 92,
+   "parts": [
+    [
+     [
+      237,
+      258
+     ],
+     [
+      262,
+      283
+     ]
+    ],
+    [
+     [
+      262,
+      308
+     ],
+     [
+      290,
+      336
+     ]
+    ],
+    [
+     [
+      290,
+      426
+     ],
+     [
+      329,
+      465
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_03_ice",
+   "first": 329,
+   "frames": 25,
+   "parts": [
+    [
+     [
+      329,
+      498
+     ],
+     [
+      354,
+      523
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_04_jar",
+   "first": 354,
+   "frames": 180,
+   "parts": [
+    [
+     [
+      354,
+      663
+     ],
+     [
+      534,
+      843
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_05_worlds",
+   "first": 534,
+   "frames": 219,
+   "parts": [
+    [
+     [
+      534,
+      990
+     ],
+     [
+      579,
+      1035
+     ],
+     [
+      597,
+      1065
+     ],
+     [
+      753,
+      1221
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_06_shelf",
+   "first": 753,
+   "frames": 50,
+   "parts": [
+    [
+     [
+      753,
+      1221
+     ],
+     [
+      803,
+      1271
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_07_drawers",
+   "first": 803,
+   "frames": 370,
+   "parts": [
+    [
+     [
+      803,
+      1943
+     ],
+     [
+      915,
+      2055
+     ],
+     [
+      929,
+      2091
+     ],
+     [
+      965,
+      2127
+     ],
+     [
+      984,
+      2160
+     ],
+     [
+      1065,
+      2241
+     ],
+     [
+      1095,
+      2295
+     ],
+     [
+      1146,
+      2346
+     ],
+     [
+      1173,
+      2380
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_08_ten",
+   "first": 1173,
+   "frames": 54,
+   "parts": [
+    [
+     [
+      1173,
+      2491
+     ],
+     [
+      1227,
+      2545
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_09_letter",
+   "first": 1227,
+   "frames": 91,
+   "parts": [
+    [
+     [
+      1227,
+      2562
+     ],
+     [
+      1318,
+      2653
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_10_jars",
+   "first": 1318,
+   "frames": 64,
+   "parts": [
+    [
+     [
+      1318,
+      2972
+     ],
+     [
+      1382,
+      3036
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_11_lights",
+   "first": 1382,
+   "frames": 148,
+   "parts": [
+    [
+     [
+      1382,
+      3334
+     ],
+     [
+      1530,
+      3482
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "short_12_end",
+   "first": 1530,
+   "frames": 117,
+   "parts": [
+    [
+     [
+      1530,
+      3502
+     ],
+     [
+      1647,
+      3619
+     ]
+    ]
+   ]
+  }
+ ]
+}

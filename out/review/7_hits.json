@@ -1,0 +1,527 @@
+{
+ "clock": "seconds on the video's clock; segment 7_company starts at 49.30 (frame 1479)",
+ "strength": "0..1; `end` = a sound that lasts",
+ "worlds": 32,
+ "functionMarbles": 42,
+ "hits": [
+  {
+   "t": 49.3,
+   "end": 50.1,
+   "kind": "world-fair",
+   "strength": 0.45,
+   "note": "the evening fair of part 6 goes on, then gets small and far as the glass closes"
+  },
+  {
+   "t": 49.36,
+   "end": 49.8,
+   "kind": "glass-close",
+   "strength": 0.55,
+   "note": "the glass comes up round the fair: soft clear glass ring, like a finger on a wine glass"
+  },
+  {
+   "t": 49.45,
+   "end": 50.55,
+   "kind": "pull-back",
+   "strength": 0.35,
+   "note": "the lens flies back, row after row of globes: light rising air, tiny glass tinkles"
+  },
+  {
+   "t": 50.36,
+   "kind": "orb-pop",
+   "strength": 0.4,
+   "note": "the Orb hops out through the glass: small pop"
+  },
+  {
+   "t": 50.52,
+   "kind": "all-32",
+   "strength": 0.4,
+   "note": "the whole shelf is in the picture, on 'all': one warm wooden and glass note"
+  },
+  {
+   "t": 50.8,
+   "kind": "orb-on-wood",
+   "strength": 0.55,
+   "note": "it lands on the shelf: wooden tock"
+  },
+  {
+   "t": 50.97,
+   "kind": "orb-on-wood",
+   "strength": 0.2,
+   "note": "small second bounce"
+  },
+  {
+   "t": 51.12,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "off the shelf: short air"
+  },
+  {
+   "t": 51.56,
+   "kind": "orb-on-paper",
+   "strength": 0.6,
+   "note": "lands on the paper floor: dull soft tap"
+  },
+  {
+   "t": 51.73,
+   "kind": "orb-on-paper",
+   "strength": 0.25,
+   "note": "second bounce"
+  },
+  {
+   "t": 51.73,
+   "end": 52.8,
+   "kind": "orb-roll",
+   "strength": 0.35,
+   "note": "rolls towards us and slows down"
+  },
+  {
+   "t": 54.15,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 54.28,
+   "kind": "marble-land",
+   "strength": 0.75,
+   "note": "notifications drops in, on its word: glass marble on paper over wood"
+  },
+  {
+   "t": 54.4,
+   "end": 55.4,
+   "kind": "bell-ring",
+   "strength": 0.4,
+   "note": "the bell swings: one small clear bell, three soft swings"
+  },
+  {
+   "t": 54.581,
+   "kind": "marble-land",
+   "strength": 0.28,
+   "note": "notifications, second bounce"
+  },
+  {
+   "t": 55.37,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 55.5,
+   "kind": "marble-land",
+   "strength": 0.75,
+   "note": "wifi drops in, on its word: glass marble on paper over wood"
+  },
+  {
+   "t": 55.62,
+   "end": 56.17,
+   "kind": "wifi-arcs",
+   "strength": 0.4,
+   "note": "dot and three arcs light one after another: four soft rising ticks"
+  },
+  {
+   "t": 55.801,
+   "kind": "marble-land",
+   "strength": 0.28,
+   "note": "wifi, second bounce"
+  },
+  {
+   "t": 56.11,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 56.24,
+   "kind": "marble-land",
+   "strength": 0.75,
+   "note": "bluetooth drops in, on its word: glass marble on paper over wood"
+  },
+  {
+   "t": 56.541,
+   "kind": "marble-land",
+   "strength": 0.28,
+   "note": "bluetooth, second bounce"
+  },
+  {
+   "t": 56.62,
+   "kind": "marble-click",
+   "strength": 0.6,
+   "note": "Bluetooth rolls against Wi-Fi: glass click"
+  },
+  {
+   "t": 56.64,
+   "kind": "bluetooth-pair",
+   "strength": 0.4,
+   "note": "and they are paired: two soft notes, low then high"
+  },
+  {
+   "t": 56.89,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 57.02,
+   "kind": "marble-land",
+   "strength": 0.75,
+   "note": "note drops in, on its word: glass marble on paper over wood"
+  },
+  {
+   "t": 57.14,
+   "end": 57.76,
+   "kind": "note-write",
+   "strength": 0.4,
+   "note": "four lines get written: pencil on paper"
+  },
+  {
+   "t": 57.321,
+   "kind": "marble-land",
+   "strength": 0.28,
+   "note": "note, second bounce"
+  },
+  {
+   "t": 57.51,
+   "end": 58.36,
+   "kind": "marble-roll",
+   "strength": 0.35,
+   "note": "photo rolls in and stops"
+  },
+  {
+   "t": 57.53,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 57.66,
+   "kind": "marble-land",
+   "strength": 0.75,
+   "note": "weather drops in, on its word: glass marble on paper over wood"
+  },
+  {
+   "t": 57.78,
+   "end": 58.63,
+   "kind": "cloud-drift",
+   "strength": 0.4,
+   "note": "the cloud drifts off the sun: soft breath of air"
+  },
+  {
+   "t": 57.961,
+   "kind": "marble-land",
+   "strength": 0.28,
+   "note": "weather, second bounce"
+  },
+  {
+   "t": 58.23,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 58.36,
+   "kind": "marble-stop",
+   "strength": 0.3,
+   "note": "photo comes to rest, on its word"
+  },
+  {
+   "t": 58.48,
+   "end": 59.03,
+   "kind": "photo-open",
+   "strength": 0.4,
+   "note": "the picture opens like an iris: soft camera shutter"
+  },
+  {
+   "t": 59.57,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 60.02,
+   "kind": "marble-land",
+   "strength": 0.75,
+   "note": "ai_command drops in, on its word: glass marble on paper over wood"
+  },
+  {
+   "t": 60.09,
+   "end": 60.94,
+   "kind": "marble-roll",
+   "strength": 0.35,
+   "note": "voice_ai rolls in and stops"
+  },
+  {
+   "t": 60.14,
+   "end": 61.44,
+   "kind": "cursor-blink",
+   "strength": 0.4,
+   "note": "the sparkle twinkles, the cursor blinks (on at 0, 0.53, 1.05 s): tiny keyboard taps"
+  },
+  {
+   "t": 60.321,
+   "kind": "marble-land",
+   "strength": 0.28,
+   "note": "ai_command, second bounce"
+  },
+  {
+   "t": 60.81,
+   "kind": "orb-on-paper",
+   "strength": 0.2,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 60.94,
+   "kind": "marble-stop",
+   "strength": 0.3,
+   "note": "voice_ai comes to rest, on its word"
+  },
+  {
+   "t": 61.06,
+   "end": 61.96,
+   "kind": "voice-bars",
+   "strength": 0.4,
+   "note": "the bars dance: soft voice-like murmur"
+  },
+  {
+   "t": 61.7,
+   "end": 63.7,
+   "kind": "marbles-rush",
+   "strength": 0.5,
+   "note": "34 marbles roll in from every side: many rolling balls, thick at 62.6, thin at the end"
+  },
+  {
+   "t": 61.72,
+   "end": 62.5,
+   "kind": "row-parts",
+   "strength": 0.3,
+   "note": "the eight roll apart to make room: soft rolling"
+  },
+  {
+   "t": 61.93,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 62.28,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "the Orb hops on"
+  },
+  {
+   "t": 62.65,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "year_progress finds its place"
+  },
+  {
+   "t": 62.66,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "the Orb lands in the middle of the ring"
+  },
+  {
+   "t": 62.698,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "extra_dim finds its place"
+  },
+  {
+   "t": 62.707,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "eye_comfort finds its place"
+  },
+  {
+   "t": 62.742,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "storage finds its place"
+  },
+  {
+   "t": 62.776,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "pomodoro finds its place"
+  },
+  {
+   "t": 62.809,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "auto_rotate finds its place"
+  },
+  {
+   "t": 62.841,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "dnd finds its place"
+  },
+  {
+   "t": 62.872,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "battery finds its place"
+  },
+  {
+   "t": 62.902,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "location finds its place"
+  },
+  {
+   "t": 62.932,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "coin_dice finds its place"
+  },
+  {
+   "t": 62.961,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "counter finds its place"
+  },
+  {
+   "t": 62.989,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "shortcut finds its place"
+  },
+  {
+   "t": 63.018,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "breathe finds its place"
+  },
+  {
+   "t": 63.046,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "volume finds its place"
+  },
+  {
+   "t": 63.074,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "clock finds its place"
+  },
+  {
+   "t": 63.101,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "hidden_vault finds its place"
+  },
+  {
+   "t": 63.128,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "calculator finds its place"
+  },
+  {
+   "t": 63.155,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "brightness finds its place"
+  },
+  {
+   "t": 63.182,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "screen_time finds its place"
+  },
+  {
+   "t": 63.208,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "earbuds finds its place"
+  },
+  {
+   "t": 63.234,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "hotspot finds its place"
+  },
+  {
+   "t": 63.26,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "countdown finds its place"
+  },
+  {
+   "t": 63.286,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "compass finds its place"
+  },
+  {
+   "t": 63.312,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "sound finds its place"
+  },
+  {
+   "t": 63.337,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "world_clock finds its place"
+  },
+  {
+   "t": 63.362,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "user_guide finds its place"
+  },
+  {
+   "t": 63.388,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "timer finds its place"
+  },
+  {
+   "t": 63.413,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "torch finds its place"
+  },
+  {
+   "t": 63.437,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "quote finds its place"
+  },
+  {
+   "t": 63.462,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "capsule finds its place"
+  },
+  {
+   "t": 63.487,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "task finds its place"
+  },
+  {
+   "t": 63.511,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "calendar finds its place"
+  },
+  {
+   "t": 63.536,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "qr_pass finds its place"
+  },
+  {
+   "t": 63.56,
+   "kind": "marble-settle",
+   "strength": 0.16,
+   "note": "contact finds its place"
+  },
+  {
+   "t": 63.72,
+   "kind": "all-42",
+   "strength": 0.35,
+   "note": "all 42 are there and at rest, on 'altogether'; quiet until the next part"
+  }
+ ]
+}

@@ -1,0 +1,538 @@
+{
+ "clock": "seconds on the video's clock; part 9 starts at 85.10 (frame 2553)",
+ "strength": "0..1; `end` = a sound that lasts",
+ "hits": [
+  {
+   "t": 85.1,
+   "end": 85.9,
+   "kind": "phone-slide",
+   "strength": 0.35,
+   "note": "nine phones slide aside, left and right"
+  },
+  {
+   "t": 85.15,
+   "end": 86.3,
+   "kind": "marbles-roll",
+   "strength": 0.5,
+   "note": "23 marbles roll in past the lens to the phone"
+  },
+  {
+   "t": 85.317,
+   "kind": "ball-click",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.332,
+   "kind": "ball-click",
+   "strength": 0.6,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.35,
+   "kind": "ball-click",
+   "strength": 0.6,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.401,
+   "kind": "ball-click",
+   "strength": 0.6,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.496,
+   "kind": "ball-click",
+   "strength": 0.6,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.552,
+   "kind": "ball-click",
+   "strength": 0.46,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.684,
+   "kind": "ball-click",
+   "strength": 0.35,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.722,
+   "kind": "ball-click",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.75,
+   "kind": "tap",
+   "strength": 0.8,
+   "note": "the Orb taps the letter C on the glass, on 'letter'"
+  },
+  {
+   "t": 85.761,
+   "kind": "ball-click",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 85.78,
+   "kind": "ball-click",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 86.005,
+   "kind": "ball-click",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 86.16,
+   "kind": "orb-on-paper",
+   "strength": 0.35,
+   "note": "the Orb lands"
+  },
+  {
+   "t": 86.274,
+   "kind": "ball-click",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 86.33,
+   "kind": "ball-click",
+   "strength": 0.33,
+   "note": "marble on marble"
+  },
+  {
+   "t": 86.4,
+   "kind": "orb-on-paper",
+   "strength": 0.15,
+   "note": "small bounce"
+  },
+  {
+   "t": 86.9,
+   "end": 87.93,
+   "kind": "marbles-roll",
+   "strength": 0.4,
+   "note": "the seven Cs roll out of the crowd"
+  },
+  {
+   "t": 87.29,
+   "end": 87.7,
+   "kind": "screen-gather",
+   "strength": 0.35,
+   "note": "the seven apps gather on the screen, on 'comes'"
+  },
+  {
+   "t": 87.352,
+   "kind": "ball-click",
+   "strength": 0.07,
+   "note": "marble on marble"
+  },
+  {
+   "t": 87.378,
+   "kind": "ball-click",
+   "strength": 0.09,
+   "note": "marble on marble"
+  },
+  {
+   "t": 87.48,
+   "kind": "ball-in-line",
+   "strength": 0.3,
+   "note": "C 1 of 7 stops in the line: a rising row of soft clicks"
+  },
+  {
+   "t": 87.552,
+   "kind": "ball-in-line",
+   "strength": 0.33,
+   "note": "C 2 of 7 stops in the line: a rising row of soft clicks"
+  },
+  {
+   "t": 87.624,
+   "kind": "ball-in-line",
+   "strength": 0.36,
+   "note": "C 3 of 7 stops in the line: a rising row of soft clicks"
+  },
+  {
+   "t": 87.696,
+   "kind": "ball-in-line",
+   "strength": 0.39,
+   "note": "C 4 of 7 stops in the line: a rising row of soft clicks"
+  },
+  {
+   "t": 87.768,
+   "kind": "ball-in-line",
+   "strength": 0.42,
+   "note": "C 5 of 7 stops in the line: a rising row of soft clicks"
+  },
+  {
+   "t": 87.84,
+   "kind": "ball-in-line",
+   "strength": 0.45,
+   "note": "C 6 of 7 stops in the line: a rising row of soft clicks"
+  },
+  {
+   "t": 87.912,
+   "kind": "ball-in-line",
+   "strength": 0.48,
+   "note": "C 7 of 7 stops in the line: a rising row of soft clicks, the last on 'to you'"
+  },
+  {
+   "t": 88.34,
+   "kind": "orb-on-paper",
+   "strength": 0.35,
+   "note": "happy hop"
+  },
+  {
+   "t": 88.9,
+   "end": 90.25,
+   "kind": "stage-pan",
+   "strength": 0.45,
+   "note": "the lens and the phone glide to the three jars: long soft whoosh"
+  },
+  {
+   "t": 88.92,
+   "end": 90.35,
+   "kind": "orb-roll",
+   "strength": 0.35,
+   "note": "the Orb rolls along"
+  },
+  {
+   "t": 89.42,
+   "end": 89.98,
+   "kind": "phone-turn",
+   "strength": 0.4,
+   "note": "the phone turns once round behind the jars"
+  },
+  {
+   "t": 92.06,
+   "end": 92.95,
+   "kind": "water-pour",
+   "strength": 0.6,
+   "note": "water pours into jar 1 and rises"
+  },
+  {
+   "t": 92.36,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 1 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 92.445,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 2 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 92.53,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 3 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 92.615,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 4 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 92.7,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 5 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 92.785,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 6 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 92.87,
+   "kind": "splash",
+   "strength": 0.4,
+   "note": "marble 7 of 7 drops in: small plop, it becomes a fish"
+  },
+  {
+   "t": 93,
+   "end": 97,
+   "kind": "underwater",
+   "strength": 0.25,
+   "note": "aquarium: soft bubbles, lower after 95"
+  },
+  {
+   "t": 93.62,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "happy hop"
+  },
+  {
+   "t": 93.88,
+   "end": 94.72,
+   "kind": "orb-roll",
+   "strength": 0.3,
+   "note": "the Orb rolls to jar 2"
+  },
+  {
+   "t": 94,
+   "kind": "gear-drop",
+   "strength": 0.6,
+   "note": "the brass movement drops into jar 2"
+  },
+  {
+   "t": 94.08,
+   "kind": "gear-drop",
+   "strength": 0.45,
+   "note": "wheel 1 of 3 drops onto its axle: brass clunk"
+  },
+  {
+   "t": 94.2,
+   "kind": "gear-drop",
+   "strength": 0.45,
+   "note": "wheel 2 of 3 drops onto its axle: brass clunk"
+  },
+  {
+   "t": 94.3,
+   "kind": "gear-drop",
+   "strength": 0.45,
+   "note": "wheel 3 of 3 drops onto its axle: brass clunk"
+  },
+  {
+   "t": 94.5,
+   "end": 99.6,
+   "kind": "gears-run",
+   "strength": 0.5,
+   "note": "the wheels start to turn, on 'run'; slower from 97, still by 100"
+  },
+  {
+   "t": 94.55,
+   "end": 94.95,
+   "kind": "screen-slide",
+   "strength": 0.2,
+   "note": "the screen slides to the Work jar"
+  },
+  {
+   "t": 94.95,
+   "kind": "ball-on-brass",
+   "strength": 0.4,
+   "note": "a small marble drops between two teeth and rides along"
+  },
+  {
+   "t": 95.3,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "happy hop"
+  },
+  {
+   "t": 95.68,
+   "kind": "ball-on-brass",
+   "strength": 0.4,
+   "note": "a small marble drops between two teeth and rides along"
+  },
+  {
+   "t": 96.45,
+   "kind": "ball-on-brass",
+   "strength": 0.4,
+   "note": "a small marble drops between two teeth and rides along"
+  },
+  {
+   "t": 97.35,
+   "kind": "ball-on-brass",
+   "strength": 0.4,
+   "note": "a small marble drops between two teeth and rides along"
+  },
+  {
+   "t": 97.38,
+   "end": 98.15,
+   "kind": "sand-pour",
+   "strength": 0.5,
+   "note": "sand pours into jar 3: soft hiss"
+  },
+  {
+   "t": 97.42,
+   "end": 97.8,
+   "kind": "screen-slide",
+   "strength": 0.2,
+   "note": "the screen slides to the Focus jar"
+  },
+  {
+   "t": 98.2,
+   "kind": "stone-on-sand",
+   "strength": 0.4,
+   "note": "stone 1 of 3 lands: dull thud"
+  },
+  {
+   "t": 98.3,
+   "kind": "stone-on-sand",
+   "strength": 0.3,
+   "note": "stone 2 of 3 lands: dull thud"
+  },
+  {
+   "t": 98.4,
+   "kind": "stone-on-sand",
+   "strength": 0.2,
+   "note": "stone 3 of 3 lands: dull thud"
+  },
+  {
+   "t": 98.5,
+   "end": 99.15,
+   "kind": "sand-rake",
+   "strength": 0.25,
+   "note": "rake lines spread from the stones, just before 'quiet'"
+  },
+  {
+   "t": 98.86,
+   "kind": "ball-on-sand",
+   "strength": 0.2,
+   "note": "the marble lands softly"
+  },
+  {
+   "t": 99.05,
+   "end": 100.62,
+   "kind": "sand-line",
+   "strength": 0.2,
+   "note": "it draws the last line, slower and slower; then silence"
+  },
+  {
+   "t": 101.1,
+   "end": 102.36,
+   "kind": "orb-roll",
+   "strength": 0.35,
+   "note": "change of pace: the Orb rolls off to the right"
+  },
+  {
+   "t": 101.15,
+   "end": 102.35,
+   "kind": "stage-pan",
+   "strength": 0.4,
+   "note": "phone and lens follow: whoosh"
+  },
+  {
+   "t": 101.55,
+   "end": 102.1,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns once round"
+  },
+  {
+   "t": 102.58,
+   "kind": "orb-hop",
+   "strength": 0.35,
+   "note": "the Orb jumps"
+  },
+  {
+   "t": 103.1,
+   "kind": "orb-on-phone",
+   "strength": 0.4,
+   "note": "and lands on top of the phone"
+  },
+  {
+   "t": 104.12,
+   "end": 104.42,
+   "kind": "status-hide",
+   "strength": 0.45,
+   "note": "the status bar slides away, on 'status': tiny swish"
+  },
+  {
+   "t": 104.44,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "the Orb jumps off"
+  },
+  {
+   "t": 104.6,
+   "end": 105.3,
+   "kind": "record-roll",
+   "strength": 0.4,
+   "note": "a black record rolls in on its edge"
+  },
+  {
+   "t": 104.74,
+   "end": 105.2,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns once round"
+  },
+  {
+   "t": 105,
+   "kind": "orb-on-paper",
+   "strength": 0.25,
+   "note": "the Orb lands behind the record"
+  },
+  {
+   "t": 105.5,
+   "end": 106.38,
+   "kind": "glass-fade",
+   "strength": 0.4,
+   "note": "the record turns to clear glass, on 'fade the vinyl disc': airy shimmer"
+  },
+  {
+   "t": 105.98,
+   "kind": "orb-hop",
+   "strength": 0.2,
+   "note": "the Orb jumps behind the glass"
+  },
+  {
+   "t": 106.5,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "and lands"
+  },
+  {
+   "t": 106.5,
+   "end": 107.1,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns once round, the lens moves in"
+  },
+  {
+   "t": 107.52,
+   "end": 108.02,
+   "kind": "coin-flip",
+   "strength": 0.4,
+   "note": "the weather marble lifts off the glass and turns over"
+  },
+  {
+   "t": 107.86,
+   "kind": "coin-turn",
+   "strength": 0.35,
+   "note": "48 degrees faces us, just before 'Fahrenheit'"
+  },
+  {
+   "t": 108.02,
+   "kind": "coin-set",
+   "strength": 0.5,
+   "note": "it clicks back into place"
+  },
+  {
+   "t": 108.4,
+   "end": 109.3,
+   "kind": "pull-back",
+   "strength": 0.3,
+   "note": "the lens pulls back"
+  },
+  {
+   "t": 108.4,
+   "end": 109.2,
+   "kind": "orb-roll",
+   "strength": 0.3,
+   "note": "the Orb rolls in from the right"
+  },
+  {
+   "t": 109.2,
+   "end": 109.62,
+   "kind": "sheet-open",
+   "strength": 0.35,
+   "note": "the Settings sheet slides up, just before 'Settings'"
+  },
+  {
+   "t": 109.98,
+   "kind": "orb-on-paper",
+   "strength": 0.25,
+   "note": "content little hop"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "clock": "seconds on the video's clock; segment 5_worlds starts at 33.07 (frame 992)",
+ "strength": "0..1; `end` = a sound that lasts",
+ "hits": [
+  {
+   "t": 33.45,
+   "end": 34,
+   "kind": "glass-clear",
+   "strength": 0.3,
+   "note": "the Spotify marble turns to clear glass and a room appears in it"
+  },
+  {
+   "t": 33.9,
+   "end": 34.645,
+   "kind": "whoosh-in",
+   "strength": 0.4,
+   "note": "the lens goes through the jar and into the marble, strongest at the end"
+  },
+  {
+   "t": 34.645,
+   "end": 37.9,
+   "kind": "world-room",
+   "strength": 0.6,
+   "note": "through the marble: small warm room, soft and dry"
+  },
+  {
+   "t": 35.05,
+   "end": 35.56,
+   "kind": "fall",
+   "strength": 0.2,
+   "note": "the Orb falls in from above"
+  },
+  {
+   "t": 35.56,
+   "kind": "cushion",
+   "strength": 1,
+   "note": "lands deep in a corduroy cushion: soft, low"
+  },
+  {
+   "t": 35.68,
+   "kind": "cushion-spring",
+   "strength": 0.6,
+   "note": "and is thrown up"
+  },
+  {
+   "t": 36.6,
+   "kind": "plush",
+   "strength": 0.7,
+   "note": "lands on the big bear's head, on 'teddies'"
+  },
+  {
+   "t": 36.76,
+   "end": 37.4,
+   "kind": "plush",
+   "strength": 0.3,
+   "note": "tiny hop, then rolls down through the fur"
+  },
+  {
+   "t": 37.4,
+   "kind": "water-plop",
+   "strength": 0.9,
+   "note": "rolls onto the button eye, which is water: ripple and plop"
+  },
+  {
+   "t": 37.6,
+   "end": 38.4,
+   "kind": "bubbles",
+   "strength": 0.6,
+   "note": "a cloud of bubbles goes in with it"
+  },
+  {
+   "t": 37.9,
+   "end": 39.88,
+   "kind": "world-water",
+   "strength": 0.7,
+   "note": "the lens goes under: everything muffled, wide"
+  },
+  {
+   "t": 38.68,
+   "kind": "swim",
+   "strength": 0.2,
+   "note": "one happy turn among the fish"
+  },
+  {
+   "t": 39.12,
+   "kind": "bubble-catch",
+   "strength": 0.7,
+   "note": "a big bubble comes up and takes the Orb in: rubbery blip"
+  },
+  {
+   "t": 39.42,
+   "end": 39.88,
+   "kind": "bubble-swell",
+   "strength": 0.6,
+   "note": "it swells until the lens is inside"
+  },
+  {
+   "t": 39.5,
+   "end": 39.8,
+   "kind": "sun-on",
+   "strength": 0.5,
+   "note": "the sun lights up inside it: warm low hum, grows"
+  },
+  {
+   "t": 39.88,
+   "end": 41.7,
+   "kind": "world-space",
+   "strength": 0.6,
+   "note": "through the bubble's skin: huge quiet, the sun's hum stays under part 6's start"
+  },
+  {
+   "t": 40.02,
+   "kind": "ring-land",
+   "strength": 0.6,
+   "note": "the Orb touches down on the ring, light stone tick"
+  },
+  {
+   "t": 40.02,
+   "end": 41.7,
+   "kind": "ring-turn",
+   "strength": 0.45,
+   "note": "the ring spins up and carries it round, gravelly, steady from 40.42 and still going at the end"
+  },
+  {
+   "t": 40.148,
+   "kind": "ring-land",
+   "strength": 0.2,
+   "note": "second tiny touch"
+  },
+  {
+   "t": 41.054,
+   "kind": "pass-far",
+   "strength": 0.15,
+   "note": "the Orb is behind the sun"
+  },
+  {
+   "t": 41.696,
+   "kind": "pass-near",
+   "strength": 0.4,
+   "note": "it comes round, nearest to the lens"
+  }
+ ]
+}

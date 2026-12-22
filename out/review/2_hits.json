@@ -1,0 +1,420 @@
+{
+ "clock": "seconds on the video's clock; segment 2_run starts at 8.6 (frame 258)",
+ "strength": "0..1",
+ "hits": [
+  {
+   "t": 8.7,
+   "kind": "paper-flap",
+   "strength": 0.35,
+   "note": "the trapdoor lets go"
+  },
+  {
+   "t": 8.962,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.065,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.138,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.152,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.229,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.301,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.318,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.467,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.477,
+   "kind": "paper-pop",
+   "strength": 0.25,
+   "note": "tiles pop out of their cells"
+  },
+  {
+   "t": 9.5,
+   "kind": "door-slam",
+   "strength": 0.9,
+   "note": "the paper trapdoor hits its stop"
+  },
+  {
+   "t": 9.86,
+   "kind": "skylight",
+   "strength": 0.4,
+   "note": "whoosh through the giant cell"
+  },
+  {
+   "t": 10.1,
+   "kind": "wood",
+   "strength": 0.8,
+   "note": "the Orb lands on the pinball table"
+  },
+  {
+   "t": 10.3,
+   "kind": "wood",
+   "strength": 0.25,
+   "note": "small second bounce"
+  },
+  {
+   "t": 10.42,
+   "kind": "bumper",
+   "strength": 0.9
+  },
+  {
+   "t": 10.72,
+   "kind": "bumper",
+   "strength": 0.95
+  },
+  {
+   "t": 11.02,
+   "kind": "bumper",
+   "strength": 1
+  },
+  {
+   "t": 11.05,
+   "kind": "wood",
+   "strength": 0.44,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.117,
+   "kind": "wood",
+   "strength": 0.51,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.167,
+   "kind": "wood",
+   "strength": 0.34,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.25,
+   "kind": "wood",
+   "strength": 0.21,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.267,
+   "kind": "wood",
+   "strength": 0.08,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.3,
+   "kind": "wood",
+   "strength": 0.37,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.317,
+   "kind": "wood",
+   "strength": 0.26,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 11.42,
+   "kind": "rubber",
+   "strength": 0.35,
+   "note": "caught by the flipper"
+  },
+  {
+   "t": 11.6,
+   "kind": "flipper",
+   "strength": 1
+  },
+  {
+   "t": 11.883,
+   "kind": "wood",
+   "strength": 0.11,
+   "note": "app marble on the table"
+  },
+  {
+   "t": 12.02,
+   "kind": "lens",
+   "strength": 0.9,
+   "note": "the Orb bumps into the lens"
+  },
+  {
+   "t": 12.42,
+   "kind": "tooth",
+   "strength": 0.9,
+   "note": "lands in wheel A"
+  },
+  {
+   "t": 12.613,
+   "kind": "tooth",
+   "strength": 0.35,
+   "note": "wheels A and B mesh"
+  },
+  {
+   "t": 12.797,
+   "kind": "tooth",
+   "strength": 0.75,
+   "note": "a tooth of B closes on the Orb"
+  },
+  {
+   "t": 12.981,
+   "kind": "tooth",
+   "strength": 0.35,
+   "note": "wheels A and B mesh"
+  },
+  {
+   "t": 13.25,
+   "kind": "tooth",
+   "strength": 0.85,
+   "note": "caught by wheel B"
+  },
+  {
+   "t": 13.75,
+   "kind": "tooth",
+   "strength": 0.8,
+   "note": "a tooth of C closes on the Orb"
+  },
+  {
+   "t": 13.84,
+   "kind": "fling",
+   "strength": 0.9,
+   "note": "shot out through the brass port"
+  },
+  {
+   "t": 14.337,
+   "kind": "cloth",
+   "strength": 0.45,
+   "note": "lands on the baize"
+  },
+  {
+   "t": 14.607,
+   "kind": "break",
+   "strength": 1,
+   "note": "the Orb hits the rack; slow motion from about 14.72 to 15.18"
+  },
+  {
+   "t": 14.608,
+   "kind": "ball-ball",
+   "strength": 1
+  },
+  {
+   "t": 14.608,
+   "kind": "ball-ball",
+   "strength": 1
+  },
+  {
+   "t": 14.609,
+   "kind": "ball-ball",
+   "strength": 0.86
+  },
+  {
+   "t": 14.609,
+   "kind": "ball-ball",
+   "strength": 1
+  },
+  {
+   "t": 14.609,
+   "kind": "ball-ball",
+   "strength": 0.54
+  },
+  {
+   "t": 14.609,
+   "kind": "ball-ball",
+   "strength": 0.44
+  },
+  {
+   "t": 14.609,
+   "kind": "ball-ball",
+   "strength": 0.89
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.9
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.38
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.29
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.35
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.73
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.76
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.37
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.29
+  },
+  {
+   "t": 14.61,
+   "kind": "ball-ball",
+   "strength": 0.56
+  },
+  {
+   "t": 14.611,
+   "kind": "ball-ball",
+   "strength": 0.17
+  },
+  {
+   "t": 14.611,
+   "kind": "ball-ball",
+   "strength": 0.23
+  },
+  {
+   "t": 14.611,
+   "kind": "ball-ball",
+   "strength": 0.19
+  },
+  {
+   "t": 15.262,
+   "kind": "cushion",
+   "strength": 0.12
+  },
+  {
+   "t": 15.314,
+   "kind": "cushion",
+   "strength": 0.15
+  },
+  {
+   "t": 15.361,
+   "kind": "cushion",
+   "strength": 0.23
+  },
+  {
+   "t": 15.362,
+   "kind": "cloth",
+   "strength": 0.09
+  },
+  {
+   "t": 15.387,
+   "kind": "cloth",
+   "strength": 0.08
+  },
+  {
+   "t": 15.4,
+   "kind": "cloth",
+   "strength": 0.1
+  },
+  {
+   "t": 15.405,
+   "kind": "cloth",
+   "strength": 0.23
+  },
+  {
+   "t": 15.44,
+   "kind": "cushion",
+   "strength": 0.21
+  },
+  {
+   "t": 15.45,
+   "kind": "cloth",
+   "strength": 0.11
+  },
+  {
+   "t": 15.521,
+   "kind": "cloth",
+   "strength": 0.13
+  },
+  {
+   "t": 15.567,
+   "kind": "ball-ball",
+   "strength": 0.62
+  },
+  {
+   "t": 15.589,
+   "kind": "cushion",
+   "strength": 0.15
+  },
+  {
+   "t": 15.612,
+   "kind": "cloth",
+   "strength": 0.08
+  },
+  {
+   "t": 15.674,
+   "kind": "cushion",
+   "strength": 0.13
+  },
+  {
+   "t": 15.703,
+   "kind": "cloth",
+   "strength": 0.14
+  },
+  {
+   "t": 15.78,
+   "kind": "pocket",
+   "strength": 0.8,
+   "note": "over the lip, then falling in the dark"
+  },
+  {
+   "t": 15.83,
+   "kind": "cushion",
+   "strength": 0.19
+  },
+  {
+   "t": 15.894,
+   "kind": "cushion",
+   "strength": 0.15
+  },
+  {
+   "t": 15.922,
+   "kind": "cloth",
+   "strength": 0.14
+  },
+  {
+   "t": 15.939,
+   "kind": "cloth",
+   "strength": 0.08
+  }
+ ]
+}

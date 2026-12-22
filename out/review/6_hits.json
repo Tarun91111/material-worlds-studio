@@ -1,0 +1,191 @@
+{
+ "clock": "seconds on the video's clock; segment 6_worlds starts at 41.70 (frame 1251)",
+ "strength": "0..1; `end` = a sound that lasts",
+ "hits": [
+  {
+   "t": 41.72,
+   "end": 42.16,
+   "kind": "sun-off",
+   "strength": 0.4,
+   "note": "the sun sinks into the label: part 5's warm hum fades away"
+  },
+  {
+   "t": 41.74,
+   "end": 42.3,
+   "kind": "groove-run",
+   "strength": 0.4,
+   "note": "black grooves run outwards from the label over the ring: soft rising scratch"
+  },
+  {
+   "t": 42.3,
+   "end": 43.786,
+   "kind": "world-room",
+   "strength": 0.5,
+   "note": "the turntable's room: warm, small, dark"
+  },
+  {
+   "t": 42.33,
+   "kind": "needle",
+   "strength": 0.7,
+   "note": "the needle is down in the outer groove: one soft thump, just before 'vinyl'"
+  },
+  {
+   "t": 42.36,
+   "end": 43.72,
+   "kind": "record-noise",
+   "strength": 0.45,
+   "note": "crackle and hiss, the record turns at 45 rpm (one turn = 1.333 s), cut off as the lens goes through the sleeve"
+  },
+  {
+   "t": 42.94,
+   "end": 43.3,
+   "kind": "slide-out",
+   "strength": 0.3,
+   "note": "the Orb slides out over the grooves to the edge"
+  },
+  {
+   "t": 43.3,
+   "end": 43.7,
+   "kind": "flung",
+   "strength": 0.7,
+   "note": "off the record's edge: quick light whoosh"
+  },
+  {
+   "t": 43.427,
+   "kind": "sleeve-in",
+   "strength": 0.4,
+   "note": "the Orb goes into the picture on the sleeve: soft card puff"
+  },
+  {
+   "t": 43.735,
+   "kind": "string-catch",
+   "strength": 0.3,
+   "note": "two fine strings take the Orb: tiny tight tick"
+  },
+  {
+   "t": 43.786,
+   "end": 46.1,
+   "kind": "world-paper",
+   "strength": 0.5,
+   "note": "the lens goes through too: bright, dry, very quiet studio"
+  },
+  {
+   "t": 43.91,
+   "kind": "cradle-click",
+   "strength": 1,
+   "note": "the Orb hits the row, on 'bounce'; the green ball flies out"
+  },
+  {
+   "t": 43.94,
+   "end": 44.45,
+   "kind": "ball-swing",
+   "strength": 0.12,
+   "note": "the green ball (right) swings out and back, soft air"
+  },
+  {
+   "t": 44.47,
+   "kind": "cradle-click",
+   "strength": 0.96,
+   "note": "the green ball comes back, the Orb flies out"
+  },
+  {
+   "t": 44.5,
+   "end": 45.01,
+   "kind": "ball-swing",
+   "strength": 0.12,
+   "note": "the Orb (left) swings out and back, soft air"
+  },
+  {
+   "t": 45.03,
+   "kind": "cradle-click",
+   "strength": 0.92,
+   "note": "the Orb hits again, on 'cradle'"
+  },
+  {
+   "t": 45.06,
+   "end": 45.57,
+   "kind": "ball-swing",
+   "strength": 0.12,
+   "note": "the green ball (right) swings out and back, soft air"
+  },
+  {
+   "t": 45.59,
+   "kind": "cradle-click",
+   "strength": 0.88,
+   "note": "the green ball comes back; the Orb flies out for the last time"
+  },
+  {
+   "t": 45.62,
+   "end": 45.8,
+   "kind": "ball-swing",
+   "strength": 0.12,
+   "note": "the Orb (left) swings out and back, soft air"
+  },
+  {
+   "t": 45.8,
+   "kind": "string-snap",
+   "strength": 0.6,
+   "note": "the strings let go: small pluck, two strings swing free"
+  },
+  {
+   "t": 45.88,
+   "end": 46.2,
+   "kind": "balloon-fill",
+   "strength": 0.5,
+   "note": "it swells into a balloon: short rubbery stretch"
+  },
+  {
+   "t": 45.95,
+   "end": 46.75,
+   "kind": "rise",
+   "strength": 0.35,
+   "note": "up past the wooden rails into the sky: air opens out"
+  },
+  {
+   "t": 46.2,
+   "end": 47.85,
+   "kind": "world-sky",
+   "strength": 0.4,
+   "note": "soft open air, light wind; nothing sharp in here"
+  },
+  {
+   "t": 46.95,
+   "kind": "balloon-touch",
+   "strength": 0.12,
+   "note": "balloons sway, faint rubber creak"
+  },
+  {
+   "t": 47.35,
+   "end": 48.12,
+   "kind": "balloon-pass",
+   "strength": 0.55,
+   "note": "a huge balloon drifts by from right to left behind the Orb: low soft air, evening comes in on its right side"
+  },
+  {
+   "t": 47.75,
+   "end": 49.3,
+   "kind": "world-fair",
+   "strength": 0.5,
+   "note": "evening at the fair: far crowd, crickets, a small organ far away; goes on into part 7"
+  },
+  {
+   "t": 48.1,
+   "end": 49.3,
+   "kind": "wheel-turn",
+   "strength": 0.35,
+   "note": "the wheel: slow wooden creak and a soft motor, steady, goes on into part 7"
+  },
+  {
+   "t": 48.5,
+   "kind": "cabin-land",
+   "strength": 0.55,
+   "note": "the Orb settles into its cabin: small padded tub, little bell from the canopy"
+  },
+  {
+   "t": 49.2,
+   "kind": "over-the-top",
+   "strength": 0.25,
+   "note": "the Orb's cabin is at the very top"
+  }
+ ]
+}

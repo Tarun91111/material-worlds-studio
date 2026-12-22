@@ -1,0 +1,406 @@
+{
+ "clock": "seconds on the video's clock; part 10 starts at 110.60 (frame 3318)",
+ "strength": "0..1; `end` = a sound that lasts",
+ "hits": [
+  {
+   "t": 110.6,
+   "end": 111.06,
+   "kind": "wall-sink",
+   "strength": 0.4,
+   "note": "the paper wall sinks into the floor, 32 globes stand behind it: soft paper rush"
+  },
+  {
+   "t": 110.7,
+   "end": 112.5,
+   "kind": "pull-back",
+   "strength": 0.35,
+   "note": "the lens pulls back and up: long soft whoosh under 'RollingVerse'"
+  },
+  {
+   "t": 110.78,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "the Orb jumps in surprise"
+  },
+  {
+   "t": 110.95,
+   "end": 111.85,
+   "kind": "phone-slide",
+   "strength": 0.4,
+   "note": "the phone glides out to the left"
+  },
+  {
+   "t": 111.06,
+   "kind": "orb-on-paper",
+   "strength": 0.35,
+   "note": "the Orb lands"
+  },
+  {
+   "t": 111.08,
+   "end": 112.7,
+   "kind": "orb-roll",
+   "strength": 0.45,
+   "note": "the Orb races to the shelf, fastest about 111.9"
+  },
+  {
+   "t": 112.35,
+   "end": 113.05,
+   "kind": "lights-down",
+   "strength": 0.3,
+   "note": "the room's light goes down"
+  },
+  {
+   "t": 112.7,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "the Orb jumps up"
+  },
+  {
+   "t": 113.1,
+   "kind": "orb-on-wood",
+   "strength": 0.7,
+   "note": "the Orb lands on the lowest board, on 'world': wooden knock"
+  },
+  {
+   "t": 113.1,
+   "end": 113.705,
+   "kind": "wave",
+   "strength": 0.45,
+   "note": "wave 1 of 3: 10 globes light up and start to move, one warm chord, each higher and fuller than the last"
+  },
+  {
+   "t": 113.128,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Pinball box lights up (wave 1, 1 of 10): small glass chime"
+  },
+  {
+   "t": 113.128,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Vinyl 45-RPM lights up (wave 1, 2 of 10): small glass chime"
+  },
+  {
+   "t": 113.251,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Ice rink lights up (wave 1, 3 of 10): small glass chime"
+  },
+  {
+   "t": 113.251,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Zen sand lights up (wave 1, 4 of 10): small glass chime"
+  },
+  {
+   "t": 113.258,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Walnut & brass lights up (wave 1, 5 of 10): small glass chime"
+  },
+  {
+   "t": 113.258,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Material You lights up (wave 1, 6 of 10): small glass chime"
+  },
+  {
+   "t": 113.3,
+   "kind": "orb-on-wood",
+   "strength": 0.2,
+   "note": "small bounce"
+  },
+  {
+   "t": 113.32,
+   "end": 114.14,
+   "kind": "orb-roll-wood",
+   "strength": 0.35,
+   "note": "rolls to the right along the board"
+  },
+  {
+   "t": 113.33,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Soap bubbles lights up (wave 1, 7 of 10): small glass chime"
+  },
+  {
+   "t": 113.33,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Solar orbit lights up (wave 1, 8 of 10): small glass chime"
+  },
+  {
+   "t": 113.383,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Ferris wheel lights up (wave 1, 9 of 10): small glass chime"
+  },
+  {
+   "t": 113.405,
+   "kind": "globe-on",
+   "strength": 0.3,
+   "note": "Aquarium lights up (wave 1, 10 of 10): small glass chime"
+  },
+  {
+   "t": 114.14,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "jumps up one board"
+  },
+  {
+   "t": 114.54,
+   "kind": "orb-on-wood",
+   "strength": 0.8,
+   "note": "the Orb lands on the second board, on 'apps': wooden knock"
+  },
+  {
+   "t": 114.54,
+   "end": 115.07,
+   "kind": "wave",
+   "strength": 0.6,
+   "note": "wave 2 of 3: 11 globes light up and start to move, one warm chord, each higher and fuller than the last"
+  },
+  {
+   "t": 114.568,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Sparkling pool lights up (wave 2, 1 of 11): small glass chime"
+  },
+  {
+   "t": 114.568,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Rolling tyres lights up (wave 2, 2 of 11): small glass chime"
+  },
+  {
+   "t": 114.602,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Glass jar lights up (wave 2, 3 of 11): small glass chime"
+  },
+  {
+   "t": 114.602,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Billiard table lights up (wave 2, 4 of 11): small glass chime"
+  },
+  {
+   "t": 114.691,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Cozy kitty lights up (wave 2, 5 of 11): small glass chime"
+  },
+  {
+   "t": 114.691,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Squishy mochi lights up (wave 2, 6 of 11): small glass chime"
+  },
+  {
+   "t": 114.698,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Snow globe lights up (wave 2, 7 of 11): small glass chime"
+  },
+  {
+   "t": 114.698,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Gachapon lights up (wave 2, 8 of 11): small glass chime"
+  },
+  {
+   "t": 114.707,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Frosted glass lights up (wave 2, 9 of 11): small glass chime"
+  },
+  {
+   "t": 114.74,
+   "kind": "orb-on-wood",
+   "strength": 0.2,
+   "note": "small bounce"
+  },
+  {
+   "t": 114.76,
+   "end": 115.46,
+   "kind": "orb-roll-wood",
+   "strength": 0.35,
+   "note": "rolls to the left"
+  },
+  {
+   "t": 114.77,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Plush panda lights up (wave 2, 10 of 11): small glass chime"
+  },
+  {
+   "t": 114.77,
+   "kind": "globe-on",
+   "strength": 0.38,
+   "note": "Rainy window lights up (wave 2, 11 of 11): small glass chime"
+  },
+  {
+   "t": 115.46,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "jumps up one board"
+  },
+  {
+   "t": 115.86,
+   "kind": "orb-on-wood",
+   "strength": 0.9,
+   "note": "the Orb lands on the third board, on 'rules': wooden knock"
+  },
+  {
+   "t": 115.86,
+   "end": 116.407,
+   "kind": "wave",
+   "strength": 0.85,
+   "note": "wave 3 of 3: 11 globes light up and start to move, one warm chord, each higher and fuller than the last"
+  },
+  {
+   "t": 115.875,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Lava lamp lights up (wave 3, 1 of 11): small glass chime"
+  },
+  {
+   "t": 115.942,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Newton's cradle lights up (wave 3, 2 of 11): small glass chime"
+  },
+  {
+   "t": 115.945,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Clockwork gears lights up (wave 3, 3 of 11): small glass chime"
+  },
+  {
+   "t": 115.945,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Floating balloons lights up (wave 3, 4 of 11): small glass chime"
+  },
+  {
+   "t": 115.984,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Plush bunny lights up (wave 3, 5 of 11): small glass chime"
+  },
+  {
+   "t": 115.984,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Zero-G space lights up (wave 3, 6 of 11): small glass chime"
+  },
+  {
+   "t": 116.042,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Candy gumballs lights up (wave 3, 7 of 11): small glass chime"
+  },
+  {
+   "t": 116.042,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Warm ceramic lights up (wave 3, 8 of 11): small glass chime"
+  },
+  {
+   "t": 116.086,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Plush teddy lights up (wave 3, 9 of 11): small glass chime"
+  },
+  {
+   "t": 116.1,
+   "kind": "orb-on-wood",
+   "strength": 0.25,
+   "note": "happy little bounce"
+  },
+  {
+   "t": 116.107,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Night sky lights up (wave 3, 10 of 11): small glass chime"
+  },
+  {
+   "t": 116.107,
+   "kind": "globe-on",
+   "strength": 0.46,
+   "note": "Magnetic steel lights up (wave 3, 11 of 11): small glass chime"
+  },
+  {
+   "t": 116.3,
+   "end": 117.04,
+   "kind": "orb-leap",
+   "strength": 0.55,
+   "note": "the big leap down towards us: whoosh, room light comes back"
+  },
+  {
+   "t": 117.04,
+   "kind": "orb-on-paper",
+   "strength": 0.95,
+   "note": "it lands, on 'Join'"
+  },
+  {
+   "t": 117.08,
+   "end": 117.42,
+   "kind": "tile-rise",
+   "strength": 0.6,
+   "note": "the green tile of the icon spreads out from under it and rises: deep soft pop at the end"
+  },
+  {
+   "t": 117.4,
+   "end": 118.5,
+   "kind": "orbit-draw",
+   "strength": 0.5,
+   "note": "the Orb rolls round and draws the green orbit: a rising ribbon of sound"
+  },
+  {
+   "t": 118.14,
+   "end": 118.5,
+   "kind": "letter-rise",
+   "strength": 0.6,
+   "note": "the white R rises over the orbit: solid click at the end"
+  },
+  {
+   "t": 118.3,
+   "end": 119.02,
+   "kind": "name-rise",
+   "strength": 0.35,
+   "note": "the name comes up letter by letter, left to right, very soft ticks"
+  },
+  {
+   "t": 118.5,
+   "kind": "ball-in-place",
+   "strength": 0.5,
+   "note": "the Orb stops at its place in the icon: marble click"
+  },
+  {
+   "t": 118.74,
+   "kind": "arrow-down",
+   "strength": 0.6,
+   "note": "the red arrow lands, just before 'below'"
+  },
+  {
+   "t": 119.55,
+   "kind": "blink",
+   "strength": 0.12,
+   "note": "the Orb blinks"
+  },
+  {
+   "t": 120.1,
+   "end": 120.52,
+   "kind": "orb-to-icon",
+   "strength": 0.3,
+   "note": "it shuts its eyes and turns into the icon's orange ball: one tiny warm bell"
+  },
+  {
+   "t": 121.7,
+   "kind": "still",
+   "strength": 0,
+   "note": "from here on nothing moves; the last frame is 3664 (ends 122.167)"
+  }
+ ]
+}

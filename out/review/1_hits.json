@@ -1,0 +1,3516 @@
+{
+ "clock": "seconds on the video's clock; 1_open is 0 to 8.6, 1_jar is 23.6 to 33.07",
+ "strength": "0..1; `end` = a sound that lasts; x = place on screen, -1 left to 1 right",
+ "hits": [
+  {
+   "t": 0,
+   "end": 0.32,
+   "kind": "orb-fall",
+   "strength": 0.4,
+   "note": "the red Orb falls towards an empty paper cell, wide-eyed; already in the air in the first picture"
+  },
+  {
+   "t": 0.32,
+   "x": 0,
+   "kind": "stamp-orb",
+   "strength": 1,
+   "note": "SMACK: it is squashed flat into a square tile; paper dust. The first accent of the film"
+  },
+  {
+   "t": 0.62,
+   "x": -0.3,
+   "kind": "stamp",
+   "strength": 0.55,
+   "note": "marble 1 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 0.77,
+   "x": 0.3,
+   "kind": "stamp",
+   "strength": 0.57,
+   "note": "marble 2 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 0.92,
+   "x": 0,
+   "kind": "stamp",
+   "strength": 0.59,
+   "note": "marble 3 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.07,
+   "x": 0,
+   "kind": "stamp",
+   "strength": 0.61,
+   "note": "marble 4 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.22,
+   "x": -0.3,
+   "kind": "stamp",
+   "strength": 0.63,
+   "note": "marble 5 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.37,
+   "x": 0.3,
+   "kind": "stamp",
+   "strength": 0.65,
+   "note": "marble 6 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.52,
+   "x": -0.3,
+   "kind": "stamp",
+   "strength": 0.67,
+   "note": "marble 7 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.595,
+   "x": 0.3,
+   "kind": "stamp",
+   "strength": 0.69,
+   "note": "marble 8 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.62,
+   "x": -0.18,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 1.645,
+   "end": 1.945,
+   "kind": "block-in",
+   "strength": 0.25,
+   "note": "one wooden block(s) sweep in from the right"
+  },
+  {
+   "t": 1.665,
+   "x": -0.06,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 1.67,
+   "x": -0.6,
+   "kind": "stamp",
+   "strength": 0.71,
+   "note": "marble 9 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.71,
+   "x": 0.06,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 1.745,
+   "x": -0.6,
+   "kind": "stamp",
+   "strength": 0.73,
+   "note": "marble 10 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.755,
+   "x": 0.18,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 1.82,
+   "x": -0.6,
+   "kind": "stamp",
+   "strength": 0.75,
+   "note": "marble 11 of 11 is stamped into a square tile"
+  },
+  {
+   "t": 1.92,
+   "x": -0.18,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 1.965,
+   "x": -0.06,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2,
+   "x": -0.18,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2.01,
+   "x": 0.06,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2.02,
+   "end": 2.32,
+   "kind": "block-in",
+   "strength": 0.25,
+   "note": "two wooden block(s) sweep in from the right"
+  },
+  {
+   "t": 2.045,
+   "x": -0.06,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2.045,
+   "kind": "press-row",
+   "strength": 0.95,
+   "note": "the block presses a whole row flat at once (on: flat)"
+  },
+  {
+   "t": 2.055,
+   "x": 0.18,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2.09,
+   "x": 0.06,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2.135,
+   "x": 0.18,
+   "kind": "marble-in-cell",
+   "strength": 0.18,
+   "note": "a round marble drops into its cell and hops once"
+  },
+  {
+   "t": 2.135,
+   "end": 2.405,
+   "kind": "block-out",
+   "strength": 0.2,
+   "note": "and is flicked away to the right"
+  },
+  {
+   "t": 2.42,
+   "kind": "press-row",
+   "strength": 1,
+   "note": "two blocks press the last two rows at once (on: grid)"
+  },
+  {
+   "t": 2.51,
+   "end": 2.78,
+   "kind": "block-out",
+   "strength": 0.2,
+   "note": "and is flicked away to the right"
+  },
+  {
+   "t": 2.795,
+   "kind": "tiles-straight",
+   "strength": 0.6,
+   "note": "all 24 crooked tiles click straight together (on: icons)"
+  },
+  {
+   "t": 2.81,
+   "end": 3.02,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns over like a card"
+  },
+  {
+   "t": 3.02,
+   "kind": "phone-land",
+   "strength": 0.95,
+   "note": "it lands as a thick old phone with an aerial"
+  },
+  {
+   "t": 3.17,
+   "kind": "grid-slap",
+   "strength": 0.55,
+   "note": "24 tiles that had puffed up are slapped flat again"
+  },
+  {
+   "t": 3.26,
+   "end": 3.47,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns over like a card"
+  },
+  {
+   "t": 3.47,
+   "kind": "phone-land",
+   "strength": 0.75,
+   "note": "it lands as a folding phone"
+  },
+  {
+   "t": 3.62,
+   "kind": "grid-slap",
+   "strength": 0.55,
+   "note": "24 tiles that had puffed up are slapped flat again"
+  },
+  {
+   "t": 3.71,
+   "end": 3.92,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns over like a card"
+  },
+  {
+   "t": 3.92,
+   "kind": "phone-land",
+   "strength": 0.75,
+   "note": "it lands as the first big screen with a round button"
+  },
+  {
+   "t": 4.07,
+   "kind": "grid-slap",
+   "strength": 0.55,
+   "note": "24 tiles that had puffed up are slapped flat again"
+  },
+  {
+   "t": 4.16,
+   "end": 4.37,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns over like a card"
+  },
+  {
+   "t": 4.37,
+   "kind": "phone-land",
+   "strength": 0.7,
+   "note": "it lands as a slim phone"
+  },
+  {
+   "t": 4.52,
+   "kind": "grid-slap",
+   "strength": 0.55,
+   "note": "24 tiles that had puffed up are slapped flat again"
+  },
+  {
+   "t": 4.52,
+   "end": 4.67,
+   "kind": "phone-turn",
+   "strength": 0.35,
+   "note": "the phone turns over like a card"
+  },
+  {
+   "t": 4.67,
+   "kind": "phone-land",
+   "strength": 1,
+   "note": "it lands as today's phone. FULL STOP: after this nothing moves (on: phone)"
+  },
+  {
+   "t": 4.82,
+   "kind": "tile-twitch",
+   "strength": 0.12,
+   "note": "silence, and one tiny twitch of the sleeping red tile"
+  },
+  {
+   "t": 5.1,
+   "end": 6,
+   "kind": "dive",
+   "strength": 0.3,
+   "note": "the lens dives to the sleeping tile"
+  },
+  {
+   "t": 5.55,
+   "end": 6.78,
+   "kind": "tile-tremble",
+   "strength": 0.35,
+   "note": "the red tile shivers in its paper cell, about 14 light touches a second, strongest 6.25 to 6.6"
+  },
+  {
+   "t": 6.22,
+   "end": 6.72,
+   "kind": "tile-swell",
+   "strength": 0.4,
+   "note": "it swells from a flat tile into a ball"
+  },
+  {
+   "t": 6.72,
+   "kind": "tile-round",
+   "strength": 0.5,
+   "note": "and is round: small soft pop, the eyes open"
+  },
+  {
+   "t": 7.09,
+   "end": 7.57,
+   "kind": "orb-climb",
+   "strength": 0.4,
+   "note": "it rolls up over the edge of the cell"
+  },
+  {
+   "t": 7.44,
+   "kind": "orb-on-edge",
+   "strength": 0.3,
+   "note": "paper edge gives under it"
+  },
+  {
+   "t": 7.57,
+   "kind": "orb-on-edge",
+   "strength": 0.4,
+   "note": "it stands on top"
+  },
+  {
+   "t": 7.72,
+   "kind": "orb-on-edge",
+   "strength": 0.2,
+   "note": "and rocks back"
+  },
+  {
+   "t": 8,
+   "end": 8.2,
+   "kind": "orb-tip",
+   "strength": 0.3,
+   "note": "it loses its hold"
+  },
+  {
+   "t": 8.13,
+   "end": 8.59,
+   "kind": "orb-drop",
+   "strength": 0.6,
+   "note": "it falls back through its own cell, wide-eyed"
+  },
+  {
+   "t": 23.806,
+   "x": -0.26,
+   "kind": "marble-on-glass",
+   "strength": 0.1,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 24.25,
+   "end": 25.3,
+   "kind": "phone-in",
+   "strength": 0.4,
+   "note": "the phone glides in on its stand from the right"
+  },
+  {
+   "t": 25.3,
+   "kind": "phone-set",
+   "strength": 0.35,
+   "note": "and stops: rocks a little"
+  },
+  {
+   "t": 26.42,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 1 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.49,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 2 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.56,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 3 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.63,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 4 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.7,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 5 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.77,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 6 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.84,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 7 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.91,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 8 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 26.98,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 9 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 27.05,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 10 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 27.12,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 11 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 27.19,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 12 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 27.26,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 13 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 27.33,
+   "kind": "tile-fall",
+   "strength": 0.2,
+   "note": "app tile 14 of 14 falls in from above and turns into a marble"
+  },
+  {
+   "t": 27.541,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.9,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.549,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.88,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.56,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.578,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.646,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.48,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.759,
+   "x": -0.15,
+   "kind": "marble-on-glass",
+   "strength": 0.66,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.772,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.86,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.775,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.22,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.779,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.39,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.79,
+   "x": -0.23,
+   "kind": "marble-on-glass",
+   "strength": 0.34,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.801,
+   "x": -0.27,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.807,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.812,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.33,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.816,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.819,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.831,
+   "x": -0.12,
+   "kind": "marble-on-glass",
+   "strength": 0.33,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.841,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.83,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.848,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.8,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.858,
+   "x": -0.36,
+   "kind": "marble-on-marble",
+   "strength": 0.57,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.864,
+   "x": -0.27,
+   "kind": "marble-on-glass",
+   "strength": 0.72,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.878,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.33,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.879,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.88,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.926,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.72,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.931,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.59,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.931,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.951,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.32,
+   "note": "marble on marble"
+  },
+  {
+   "t": 27.967,
+   "x": -0.28,
+   "kind": "marble-on-glass",
+   "strength": 0.32,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 27.995,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.46,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.008,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.017,
+   "x": -0.23,
+   "kind": "marble-on-glass",
+   "strength": 0.29,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.03,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.035,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.62,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.045,
+   "x": -0.3,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.046,
+   "x": -0.3,
+   "kind": "marble-on-glass",
+   "strength": 0.3,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.052,
+   "x": -0.43,
+   "kind": "marble-on-glass",
+   "strength": 0.33,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.056,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.38,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.075,
+   "x": -0.3,
+   "kind": "marble-on-marble",
+   "strength": 0.38,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.109,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.11,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.36,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.114,
+   "x": -0.3,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.119,
+   "x": -0.43,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.128,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.13,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.47,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.131,
+   "x": -0.39,
+   "kind": "marble-on-marble",
+   "strength": 0.44,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.137,
+   "x": -0.31,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.138,
+   "x": -0.27,
+   "kind": "marble-on-glass",
+   "strength": 0.27,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.145,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.51,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.146,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.32,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.187,
+   "x": -0.11,
+   "kind": "marble-on-glass",
+   "strength": 0.25,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.193,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.195,
+   "x": -0.43,
+   "kind": "marble-on-glass",
+   "strength": 0.34,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.195,
+   "x": -0.41,
+   "kind": "marble-on-glass",
+   "strength": 0.24,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.2,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.208,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.42,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.208,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.55,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.212,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.72,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.213,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.213,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.224,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.226,
+   "x": -0.24,
+   "kind": "marble-on-glass",
+   "strength": 0.15,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.229,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.36,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.237,
+   "x": -0.1,
+   "kind": "marble-on-glass",
+   "strength": 0.13,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.255,
+   "x": -0.16,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.26,
+   "x": -0.36,
+   "kind": "marble-on-marble",
+   "strength": 0.46,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.262,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.266,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.267,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.271,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.272,
+   "x": -0.26,
+   "kind": "marble-on-glass",
+   "strength": 0.18,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.28,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.281,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.42,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.282,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.297,
+   "x": -0.16,
+   "kind": "marble-on-marble",
+   "strength": 0.66,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.309,
+   "x": -0.11,
+   "kind": "marble-on-glass",
+   "strength": 0.3,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.312,
+   "x": -0.16,
+   "kind": "marble-on-glass",
+   "strength": 0.16,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.316,
+   "x": -0.24,
+   "kind": "marble-on-glass",
+   "strength": 0.12,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.317,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.322,
+   "x": -0.36,
+   "kind": "marble-on-glass",
+   "strength": 0.22,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.341,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.342,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.392,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.42,
+   "end": 28.98,
+   "kind": "tilt",
+   "strength": 0.3,
+   "note": "phone and jar lean over, the marbles slide"
+  },
+  {
+   "t": 28.422,
+   "x": -0.18,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.429,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.483,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.521,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.37,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.527,
+   "x": -0.15,
+   "kind": "marble-on-marble",
+   "strength": 0.4,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.535,
+   "x": -0.29,
+   "kind": "marble-on-glass",
+   "strength": 0.17,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.536,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.538,
+   "x": -0.28,
+   "kind": "marble-on-glass",
+   "strength": 0.18,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.56,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.583,
+   "x": -0.14,
+   "kind": "marble-on-glass",
+   "strength": 0.34,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 28.633,
+   "x": -0.3,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.638,
+   "x": -0.31,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.664,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.941,
+   "x": -0.36,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 28.989,
+   "x": -0.52,
+   "kind": "marble-on-glass",
+   "strength": 0.14,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.014,
+   "x": -0.53,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.057,
+   "x": -0.55,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.108,
+   "x": -0.63,
+   "kind": "marble-on-glass",
+   "strength": 0.37,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.11,
+   "x": -0.56,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.14,
+   "end": 29.5,
+   "kind": "tilt-back",
+   "strength": 0.3,
+   "note": "and come upright"
+  },
+  {
+   "t": 29.157,
+   "x": -0.55,
+   "kind": "marble-on-marble",
+   "strength": 0.32,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.169,
+   "x": -0.63,
+   "kind": "marble-on-glass",
+   "strength": 0.12,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.3,
+   "x": -0.34,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.429,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.43,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.43,
+   "x": -0.16,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.438,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.444,
+   "x": -0.11,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.446,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.454,
+   "x": -0.12,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.457,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.467,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.471,
+   "x": -0.42,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.471,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.473,
+   "x": -0.14,
+   "kind": "marble-on-glass",
+   "strength": 0.27,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.48,
+   "x": -0.22,
+   "kind": "marble-on-glass",
+   "strength": 0.22,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.483,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.486,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.496,
+   "x": -0.1,
+   "kind": "marble-on-marble",
+   "strength": 0.25,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.526,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.532,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.44,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.56,
+   "end": 30.36,
+   "kind": "shake",
+   "strength": 0.8,
+   "note": "phone and jar are shaken, 4.7 times a second"
+  },
+  {
+   "t": 29.578,
+   "x": -0.38,
+   "kind": "marble-on-glass",
+   "strength": 0.14,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.583,
+   "x": -0.38,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.586,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.34,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.593,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.595,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.15,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.599,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.608,
+   "x": -0.43,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.613,
+   "x": -0.09,
+   "kind": "marble-on-marble",
+   "strength": 0.53,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.614,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.62,
+   "x": -0.42,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.62,
+   "x": -0.42,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.62,
+   "x": -0.42,
+   "kind": "marble-on-marble",
+   "strength": 0.33,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.621,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.621,
+   "x": -0.31,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.635,
+   "x": -0.09,
+   "kind": "marble-on-glass",
+   "strength": 0.21,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.637,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.646,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.649,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.65,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.651,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.654,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.66,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.31,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.662,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.664,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.69,
+   "x": -0.13,
+   "kind": "marble-on-glass",
+   "strength": 0.16,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.695,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.24,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.695,
+   "x": -0.09,
+   "kind": "marble-on-glass",
+   "strength": 0.28,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.696,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.703,
+   "x": -0.39,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.703,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.707,
+   "x": -0.39,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.708,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.709,
+   "x": -0.15,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.709,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.714,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.715,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.716,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.731,
+   "x": -0.15,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.736,
+   "x": -0.29,
+   "kind": "marble-on-glass",
+   "strength": 0.1,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.749,
+   "x": -0.41,
+   "kind": "marble-on-glass",
+   "strength": 0.31,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.75,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.75,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.75,
+   "x": -0.45,
+   "kind": "marble-on-glass",
+   "strength": 0.4,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.754,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.35,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.757,
+   "x": -0.25,
+   "kind": "marble-on-glass",
+   "strength": 0.16,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.761,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.764,
+   "x": -0.17,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.771,
+   "x": -0.14,
+   "kind": "marble-on-glass",
+   "strength": 0.62,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.783,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.79,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.79,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.26,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.804,
+   "x": -0.43,
+   "kind": "marble-on-glass",
+   "strength": 0.37,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.81,
+   "x": -0.43,
+   "kind": "marble-on-marble",
+   "strength": 0.43,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.812,
+   "x": -0.43,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.814,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.816,
+   "x": -0.41,
+   "kind": "marble-on-glass",
+   "strength": 0.71,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.82,
+   "x": -0.31,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.823,
+   "x": -0.13,
+   "kind": "marble-on-glass",
+   "strength": 0.21,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.824,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.828,
+   "x": -0.3,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.842,
+   "x": -0.09,
+   "kind": "marble-on-glass",
+   "strength": 0.32,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.843,
+   "x": -0.24,
+   "kind": "marble-on-glass",
+   "strength": 0.21,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.845,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.848,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.34,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.856,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.42,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.865,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.74,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.867,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.874,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.874,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.893,
+   "x": -0.2,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.896,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.896,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.31,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.902,
+   "x": -0.08,
+   "kind": "marble-on-glass",
+   "strength": 0.54,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.904,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.29,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.905,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.65,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.906,
+   "x": -0.26,
+   "kind": "marble-on-glass",
+   "strength": 0.1,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.909,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.909,
+   "x": -0.31,
+   "kind": "marble-on-glass",
+   "strength": 0.41,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.917,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.47,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.921,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.35,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.921,
+   "x": -0.18,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.923,
+   "x": -0.38,
+   "kind": "marble-on-glass",
+   "strength": 0.56,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.924,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.926,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.938,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.938,
+   "x": -0.29,
+   "kind": "marble-on-glass",
+   "strength": 0.22,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.939,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.949,
+   "x": -0.38,
+   "kind": "marble-on-glass",
+   "strength": 0.25,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.953,
+   "x": -0.13,
+   "kind": "marble-on-glass",
+   "strength": 0.58,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.956,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.973,
+   "x": -0.18,
+   "kind": "marble-on-marble",
+   "strength": 0.53,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.974,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.53,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.975,
+   "x": -0.19,
+   "kind": "marble-on-marble",
+   "strength": 0.54,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.977,
+   "x": -0.31,
+   "kind": "marble-on-marble",
+   "strength": 0.38,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.979,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.979,
+   "x": -0.31,
+   "kind": "marble-on-glass",
+   "strength": 0.43,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.985,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.32,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.986,
+   "x": -0.24,
+   "kind": "marble-on-glass",
+   "strength": 0.69,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 29.991,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.995,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.32,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.996,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 29.999,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.001,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.59,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.003,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.003,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.31,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.004,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.008,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.53,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.016,
+   "x": -0.18,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.019,
+   "x": -0.16,
+   "kind": "marble-on-marble",
+   "strength": 0.48,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.022,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.4,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.035,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.035,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.41,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.048,
+   "x": -0.1,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.048,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.057,
+   "x": -0.3,
+   "kind": "marble-on-glass",
+   "strength": 0.62,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.059,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.06,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.06,
+   "x": -0.37,
+   "kind": "marble-on-glass",
+   "strength": 0.1,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.071,
+   "x": -0.08,
+   "kind": "marble-on-glass",
+   "strength": 0.29,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.08,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.086,
+   "x": -0.16,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.093,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.098,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.38,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.113,
+   "x": -0.33,
+   "kind": "marble-on-glass",
+   "strength": 0.49,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.121,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.5,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.128,
+   "x": -0.11,
+   "kind": "marble-on-glass",
+   "strength": 0.41,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.131,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.31,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.133,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.134,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.137,
+   "x": -0.3,
+   "kind": "marble-on-glass",
+   "strength": 0.28,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.138,
+   "x": -0.33,
+   "kind": "marble-on-marble",
+   "strength": 0.31,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.146,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.35,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.173,
+   "x": -0.38,
+   "kind": "marble-on-glass",
+   "strength": 0.27,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.173,
+   "x": -0.16,
+   "kind": "marble-on-glass",
+   "strength": 0.24,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.18,
+   "x": -0.43,
+   "kind": "marble-on-glass",
+   "strength": 0.29,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.18,
+   "x": -0.16,
+   "kind": "marble-on-marble",
+   "strength": 0.29,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.186,
+   "x": -0.2,
+   "kind": "marble-on-glass",
+   "strength": 0.89,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.188,
+   "x": -0.3,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.192,
+   "x": -0.34,
+   "kind": "marble-on-marble",
+   "strength": 0.32,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.194,
+   "x": -0.34,
+   "kind": "marble-on-glass",
+   "strength": 0.42,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.197,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.197,
+   "x": -0.19,
+   "kind": "marble-on-marble",
+   "strength": 1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.198,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.198,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.4,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.199,
+   "x": -0.3,
+   "kind": "marble-on-glass",
+   "strength": 0.18,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.199,
+   "x": -0.19,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.207,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.21,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.222,
+   "x": -0.38,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.223,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.224,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.238,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.245,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.45,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.255,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.255,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.267,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.275,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.4,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.276,
+   "x": -0.36,
+   "kind": "marble-on-glass",
+   "strength": 0.62,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.277,
+   "x": -0.37,
+   "kind": "marble-on-marble",
+   "strength": 0.45,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.28,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.64,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.281,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.29,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.283,
+   "x": -0.15,
+   "kind": "marble-on-glass",
+   "strength": 0.24,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.286,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.287,
+   "x": -0.33,
+   "kind": "marble-on-glass",
+   "strength": 0.46,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.304,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.313,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.22,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.313,
+   "x": -0.17,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.331,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.339,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.342,
+   "x": -0.16,
+   "kind": "marble-on-glass",
+   "strength": 0.25,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.348,
+   "x": -0.19,
+   "kind": "marble-on-glass",
+   "strength": 0.16,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.355,
+   "x": -0.16,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.36,
+   "end": 31.9,
+   "kind": "tumble",
+   "strength": 0.5,
+   "note": "the marbles tumble and settle"
+  },
+  {
+   "t": 30.363,
+   "x": -0.36,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.364,
+   "x": -0.19,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.371,
+   "x": -0.1,
+   "kind": "marble-on-glass",
+   "strength": 0.15,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.381,
+   "x": -0.1,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.399,
+   "x": -0.26,
+   "kind": "marble-on-glass",
+   "strength": 0.42,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.408,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.412,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.28,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.416,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.417,
+   "x": -0.19,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.446,
+   "x": -0.28,
+   "kind": "marble-on-glass",
+   "strength": 0.13,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.464,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.46,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.476,
+   "x": -0.19,
+   "kind": "marble-on-glass",
+   "strength": 0.15,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.48,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.18,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.482,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.25,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.485,
+   "x": -0.08,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.485,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.487,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.49,
+   "x": -0.19,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.492,
+   "x": -0.39,
+   "kind": "marble-on-glass",
+   "strength": 0.12,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.493,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.505,
+   "x": -0.09,
+   "kind": "marble-on-glass",
+   "strength": 0.29,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.52,
+   "x": -0.4,
+   "kind": "marble-on-marble",
+   "strength": 0.65,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.524,
+   "x": -0.34,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.525,
+   "x": -0.33,
+   "kind": "marble-on-glass",
+   "strength": 0.62,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.53,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.52,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.54,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.546,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.549,
+   "x": -0.37,
+   "kind": "marble-on-glass",
+   "strength": 0.14,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.551,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.29,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.57,
+   "x": -0.15,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.575,
+   "x": -0.33,
+   "kind": "marble-on-glass",
+   "strength": 0.17,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.579,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.48,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.588,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.53,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.593,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.55,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.601,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.623,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.624,
+   "x": -0.02,
+   "kind": "marble-on-glass",
+   "strength": 0.16,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.628,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.633,
+   "x": -0.31,
+   "kind": "marble-on-glass",
+   "strength": 0.22,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.636,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.645,
+   "x": -0.05,
+   "kind": "marble-on-glass",
+   "strength": 0.18,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.651,
+   "x": -0.02,
+   "kind": "marble-on-marble",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.66,
+   "x": -0.18,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.726,
+   "x": -0.07,
+   "kind": "marble-on-marble",
+   "strength": 0.37,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.748,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.22,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.773,
+   "x": -0.04,
+   "kind": "marble-on-marble",
+   "strength": 0.26,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.774,
+   "x": -0.02,
+   "kind": "marble-on-glass",
+   "strength": 0.55,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.777,
+   "x": -0.03,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.784,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.786,
+   "x": -0.13,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.804,
+   "x": -0.07,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.808,
+   "x": -0.03,
+   "kind": "marble-on-marble",
+   "strength": 0.48,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.828,
+   "x": -0.04,
+   "kind": "marble-on-glass",
+   "strength": 0.24,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.837,
+   "x": -0.06,
+   "kind": "marble-on-marble",
+   "strength": 0.29,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.838,
+   "x": -0.06,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.838,
+   "x": -0.06,
+   "kind": "marble-on-marble",
+   "strength": 0.3,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.84,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.84,
+   "x": -0.06,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.862,
+   "x": -0.17,
+   "kind": "marble-on-glass",
+   "strength": 0.25,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.907,
+   "x": -0.09,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.92,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.939,
+   "x": -0.25,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.946,
+   "x": -0.16,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.946,
+   "x": -0.1,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.946,
+   "x": -0.26,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.947,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.25,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.949,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.35,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.949,
+   "x": -0.26,
+   "kind": "marble-on-marble",
+   "strength": 0.46,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.95,
+   "x": -0.17,
+   "kind": "marble-on-marble",
+   "strength": 0.22,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.95,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.953,
+   "x": -0.12,
+   "kind": "marble-on-glass",
+   "strength": 0.13,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.954,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.955,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.958,
+   "x": -0.12,
+   "kind": "marble-on-marble",
+   "strength": 0.38,
+   "note": "marble on marble"
+  },
+  {
+   "t": 30.959,
+   "x": -0.31,
+   "kind": "marble-on-glass",
+   "strength": 0.45,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 30.995,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.18,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.024,
+   "x": -0.37,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.042,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.043,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.2,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.058,
+   "x": -0.45,
+   "kind": "marble-on-glass",
+   "strength": 0.29,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.059,
+   "x": -0.35,
+   "kind": "marble-on-glass",
+   "strength": 0.14,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.068,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.27,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.1,
+   "x": -0.33,
+   "kind": "marble-on-marble",
+   "strength": 0.18,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.157,
+   "x": -0.18,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.219,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.43,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.259,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.38,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.259,
+   "x": -0.41,
+   "kind": "marble-on-glass",
+   "strength": 0.51,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.277,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.21,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.293,
+   "x": -0.27,
+   "kind": "marble-on-glass",
+   "strength": 0.21,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.295,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.54,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.296,
+   "x": -0.38,
+   "kind": "marble-on-marble",
+   "strength": 0.34,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.309,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.31,
+   "x": -0.27,
+   "kind": "marble-on-marble",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.314,
+   "x": -0.28,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.326,
+   "x": -0.27,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.326,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.326,
+   "x": -0.4,
+   "kind": "marble-on-glass",
+   "strength": 0.19,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.369,
+   "x": -0.1,
+   "kind": "marble-on-glass",
+   "strength": 0.31,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.379,
+   "x": -0.13,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.386,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.393,
+   "x": -0.41,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.393,
+   "x": -0.19,
+   "kind": "marble-on-glass",
+   "strength": 0.22,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.398,
+   "x": -0.24,
+   "kind": "marble-on-glass",
+   "strength": 0.34,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.421,
+   "x": -0.24,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.441,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.457,
+   "x": -0.35,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.467,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.21,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.474,
+   "x": -0.42,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.48,
+   "x": -0.28,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.481,
+   "x": -0.13,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.506,
+   "x": -0.22,
+   "kind": "marble-on-glass",
+   "strength": 0.15,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.514,
+   "x": -0.42,
+   "kind": "marble-on-glass",
+   "strength": 0.13,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.519,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.22,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.52,
+   "x": -0.21,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.52,
+   "x": -0.42,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.522,
+   "x": -0.29,
+   "kind": "marble-on-marble",
+   "strength": 0.24,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.526,
+   "x": -0.33,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.531,
+   "x": -0.22,
+   "kind": "marble-on-marble",
+   "strength": 0.11,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.534,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.15,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.586,
+   "x": -0.11,
+   "kind": "marble-on-glass",
+   "strength": 0.34,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.632,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.634,
+   "x": -0.17,
+   "kind": "marble-on-marble",
+   "strength": 0.23,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.717,
+   "x": -0.21,
+   "kind": "marble-on-marble",
+   "strength": 0.17,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.771,
+   "x": -0.11,
+   "kind": "marble-on-marble",
+   "strength": 0.14,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.774,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.12,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.775,
+   "x": -0.14,
+   "kind": "marble-on-glass",
+   "strength": 0.23,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.776,
+   "x": -0.16,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.797,
+   "x": -0.14,
+   "kind": "marble-on-marble",
+   "strength": 0.16,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.811,
+   "x": -0.2,
+   "kind": "marble-on-marble",
+   "strength": 0.1,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.825,
+   "x": -0.32,
+   "kind": "marble-on-marble",
+   "strength": 0.19,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.826,
+   "x": -0.23,
+   "kind": "marble-on-marble",
+   "strength": 0.13,
+   "note": "marble on marble"
+  },
+  {
+   "t": 31.872,
+   "x": -0.33,
+   "kind": "marble-on-glass",
+   "strength": 0.14,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 31.939,
+   "x": -0.1,
+   "kind": "marble-on-glass",
+   "strength": 0.11,
+   "note": "a marble hits the jar"
+  },
+  {
+   "t": 32.3,
+   "end": 33.07,
+   "kind": "push-in",
+   "strength": 0.3,
+   "note": "the lens moves to the Spotify marble; goes on in part 5"
+  }
+ ]
+}

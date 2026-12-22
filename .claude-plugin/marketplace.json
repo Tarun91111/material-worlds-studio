@@ -1,0 +1,7 @@
+{
+  "name": "material-worlds-studio",
+  "owner": { "name": "Tarun91111" },
+  "plugins": [
+    { "name": "material-worlds", "source": "./", "description": "The Material Worlds video style: guide, engine and a complete example film." }
+  ]
+}

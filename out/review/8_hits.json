@@ -1,0 +1,559 @@
+{
+ "clock": "seconds on the video's clock; part 8 starts at 64.40 (frame 1932)",
+ "strength": "0..1; `end` = a sound that lasts",
+ "hits": [
+  {
+   "t": 64.54,
+   "end": 65.5,
+   "kind": "marbles-roll",
+   "strength": 0.45,
+   "note": "42 marbles roll aside to two wings: soft rolling, thins out"
+  },
+  {
+   "t": 64.56,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "the Orb hops out of the middle"
+  },
+  {
+   "t": 64.62,
+   "end": 64.86,
+   "kind": "slot-open",
+   "strength": 0.3,
+   "note": "a slot opens in the paper"
+  },
+  {
+   "t": 64.8,
+   "end": 65.4,
+   "kind": "phone-rise",
+   "strength": 0.6,
+   "note": "the phone rises out of the floor, smooth and heavy, on 'version'"
+  },
+  {
+   "t": 64.96,
+   "kind": "orb-on-paper",
+   "strength": 0.35,
+   "note": "the Orb lands beside it"
+  },
+  {
+   "t": 65.5,
+   "kind": "phone-set",
+   "strength": 0.4,
+   "note": "the phone stands: soft low thud"
+  },
+  {
+   "t": 66.84,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "happy hop lands, just after 'out'"
+  },
+  {
+   "t": 67.5,
+   "kind": "orb-hop",
+   "strength": 0.3,
+   "note": "the Orb jumps at the screen"
+  },
+  {
+   "t": 67.86,
+   "kind": "tap",
+   "strength": 0.75,
+   "note": "the Orb taps the glass: finger on phone"
+  },
+  {
+   "t": 67.9,
+   "end": 68.32,
+   "kind": "drawer-open",
+   "strength": 0.45,
+   "note": "the app drawer slides up"
+  },
+  {
+   "t": 68.22,
+   "kind": "orb-on-paper",
+   "strength": 0.3,
+   "note": "back on the floor"
+  },
+  {
+   "t": 68.42,
+   "kind": "orb-on-paper",
+   "strength": 0.12,
+   "note": "small bounce"
+  },
+  {
+   "t": 69.6,
+   "kind": "orb-on-paper",
+   "strength": 0.25,
+   "note": "impatient hop"
+  },
+  {
+   "t": 70.3,
+   "end": 70.86,
+   "kind": "phone-turn",
+   "strength": 0.4,
+   "note": "the phone turns once round: short whoosh"
+  },
+  {
+   "t": 70.52,
+   "end": 70.96,
+   "kind": "world-tank",
+   "strength": 0.55,
+   "note": "the next world grows out of the phone; it becomes the aquarium: deep soft water bloom"
+  },
+  {
+   "t": 71.46,
+   "end": 71.98,
+   "kind": "phone-turn",
+   "strength": 0.4,
+   "note": "the phone turns once round: short whoosh"
+  },
+  {
+   "t": 71.66,
+   "end": 72.06,
+   "kind": "world-room",
+   "strength": 0.55,
+   "note": "the next world grows out of the phone; it becomes the teddy shelf: warm wooden room"
+  },
+  {
+   "t": 71.98,
+   "kind": "orb-on-wood",
+   "strength": 0.35,
+   "note": "the Orb lands on the shelf"
+  },
+  {
+   "t": 72.1,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 1 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.18,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 2 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.26,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 3 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.27,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.34,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 4 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.35,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.42,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 5 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.43,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.47,
+   "end": 72.87,
+   "kind": "screen-scroll",
+   "strength": 0.2,
+   "note": "the shelf on the screen scrolls"
+  },
+  {
+   "t": 72.5,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 6 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.51,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.58,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 7 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.59,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.66,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 8 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.67,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.74,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 9 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.75,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.82,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 10 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.83,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.9,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 11 of 12 lands: soft plush thump on wood"
+  },
+  {
+   "t": 72.91,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 72.98,
+   "kind": "teddy-land",
+   "strength": 0.45,
+   "note": "teddy 12 of 12 lands: soft plush thump on wood, the last, on 'shelves'"
+  },
+  {
+   "t": 72.99,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 73.07,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 73.15,
+   "kind": "teddy-land",
+   "strength": 0.12,
+   "note": "its small bounce"
+  },
+  {
+   "t": 73.36,
+   "kind": "orb-on-wood",
+   "strength": 0.35,
+   "note": "happy hop"
+  },
+  {
+   "t": 73.66,
+   "end": 74.2,
+   "kind": "phone-turn",
+   "strength": 0.4,
+   "note": "the phone turns once round: short whoosh"
+  },
+  {
+   "t": 73.86,
+   "end": 74.3,
+   "kind": "world-space",
+   "strength": 0.55,
+   "note": "the next world grows out of the phone; it becomes the solar system: low soft bloom"
+  },
+  {
+   "t": 74.2,
+   "end": 75.95,
+   "kind": "planets-turn",
+   "strength": 0.35,
+   "note": "planets circle the sun, the rings turn: airy hum that sweeps left"
+  },
+  {
+   "t": 74.5,
+   "kind": "orb-pass",
+   "strength": 0.2,
+   "note": "the Orb passes in front of the phone"
+  },
+  {
+   "t": 75.45,
+   "kind": "planet-pass",
+   "strength": 0.2,
+   "note": "the Maps planet passes in front"
+  },
+  {
+   "t": 75.92,
+   "end": 76.46,
+   "kind": "phone-turn",
+   "strength": 0.4,
+   "note": "the phone turns once round: short whoosh"
+  },
+  {
+   "t": 76.12,
+   "end": 76.56,
+   "kind": "world-road",
+   "strength": 0.55,
+   "note": "the next world grows out of the phone; end over end, it becomes the road: rush of wind"
+  },
+  {
+   "t": 76.3,
+   "end": 79.3,
+   "kind": "road-engine",
+   "strength": 0.5,
+   "note": "driving: tyres on tarmac and wind, faster to 78.4"
+  },
+  {
+   "t": 76.5,
+   "kind": "orb-on-road",
+   "strength": 0.4,
+   "note": "the Orb drops on the road, tyres pop on"
+  },
+  {
+   "t": 77.083,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, left"
+  },
+  {
+   "t": 77.383,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, right"
+  },
+  {
+   "t": 77.646,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, left"
+  },
+  {
+   "t": 77.896,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, right"
+  },
+  {
+   "t": 78.137,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, left"
+  },
+  {
+   "t": 78.375,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, right"
+  },
+  {
+   "t": 78.612,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, left"
+  },
+  {
+   "t": 78.875,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, right"
+  },
+  {
+   "t": 79.12,
+   "end": 79.66,
+   "kind": "phone-turn",
+   "strength": 0.4,
+   "note": "the phone turns once round: short whoosh"
+  },
+  {
+   "t": 79.179,
+   "kind": "car-pass",
+   "strength": 0.5,
+   "note": "a marble on tyres whips past the lens, left"
+  },
+  {
+   "t": 79.32,
+   "end": 79.76,
+   "kind": "world-table",
+   "strength": 0.55,
+   "note": "the next world grows out of the phone; it becomes the billiard table, through a wooden triangle"
+  },
+  {
+   "t": 79.66,
+   "kind": "orb-on-baize",
+   "strength": 0.4,
+   "note": "the Orb lands on the cloth"
+  },
+  {
+   "t": 80.32,
+   "kind": "orb-on-baize",
+   "strength": 0.25,
+   "note": "small hop"
+  },
+  {
+   "t": 80.45,
+   "end": 80.92,
+   "kind": "orb-roll",
+   "strength": 0.2,
+   "note": "rolls back to aim"
+  },
+  {
+   "t": 80.97,
+   "end": 81.27,
+   "kind": "orb-roll",
+   "strength": 0.4,
+   "note": "runs at the rack"
+  },
+  {
+   "t": 81.27,
+   "kind": "rack-hit",
+   "strength": 1,
+   "note": "the Orb knocks the rack, on 'flick'; the screen is flicked in the same frame"
+  },
+  {
+   "t": 81.271,
+   "kind": "ball-click",
+   "strength": 0.8,
+   "note": "ball on ball"
+  },
+  {
+   "t": 81.36,
+   "end": 81.95,
+   "kind": "balls-roll",
+   "strength": 0.5,
+   "note": "the old rack rolls off to the left"
+  },
+  {
+   "t": 81.42,
+   "end": 81.98,
+   "kind": "rack-slide",
+   "strength": 0.5,
+   "note": "the fresh rack slides in behind the phone, wood on cloth"
+  },
+  {
+   "t": 81.98,
+   "kind": "rack-set",
+   "strength": 0.6,
+   "note": "it stops in place, balls click together, on 'rack'"
+  },
+  {
+   "t": 82.06,
+   "end": 82.4,
+   "kind": "triangle-lift",
+   "strength": 0.25,
+   "note": "the wooden triangle is lifted off"
+  },
+  {
+   "t": 82.36,
+   "end": 82.8,
+   "kind": "world-paper",
+   "strength": 0.5,
+   "note": "back to the paper stage"
+  },
+  {
+   "t": 82.66,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 2 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 82.715,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 3 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 82.77,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 4 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 82.825,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 5 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 82.88,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 6 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 82.9,
+   "kind": "orb-on-paper",
+   "strength": 0.35,
+   "note": "the Orb lands in front"
+  },
+  {
+   "t": 82.935,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 7 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 82.99,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 8 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 83.045,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 9 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 83.1,
+   "kind": "phone-slide",
+   "strength": 0.3,
+   "note": "phone 10 of 10 slides out from behind the first, like cards"
+  },
+  {
+   "t": 83.14,
+   "kind": "phones-set",
+   "strength": 0.5,
+   "note": "ten phones stand in one arc, on 'Ten'"
+  },
+  {
+   "t": 83.35,
+   "end": 84.8,
+   "kind": "orb-roll",
+   "strength": 0.25,
+   "note": "the Orb runs along the ten"
+  },
+  {
+   "t": 84.6,
+   "end": 85.7,
+   "kind": "push-in",
+   "strength": 0.3,
+   "note": "the lens moves in on the gumball drawer; goes on in part 9"
+  }
+ ]
+}

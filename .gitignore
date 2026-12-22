@@ -1,0 +1,21 @@
+node_modules/
+__pycache__/
+*.tsbuildinfo
+.DS_Store
+# made by `npm run setup`, or your own pictures and phone clips
+studio/public/icons/
+studio/public/marbles/
+studio/public/marbles9/
+studio/public/screens/
+studio/public/clips/
+captures/
+# renders and recordings
+studio/out/
+out/seg*/
+out/final/
+out/short/
+out/review/*.jpg
+out/review/*.mp4
+*.wav
+*.mp3
+*.mp4
